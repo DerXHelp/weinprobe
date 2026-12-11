@@ -40,7 +40,12 @@
         { "label": "Dilger", "value": "92 Punkte" }
       ],
       "pairing": "",
-      "profile": [],
+      "profile": [
+        { "cat": "Fruchtig", "notes": "dunkle Kirsche" },
+        { "cat": "Beerig", "notes": "schwarze Johannisbeere" },
+        { "cat": "Würzig", "notes": "Pfeffer" },
+        { "cat": "Geröstet", "notes": "Mokka, dunkle Schokolade" }
+      ],
       "price": 13.95,
       "volume": "0,75 l",
       "image": "img/wein-2.png",
