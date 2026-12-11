@@ -50,6 +50,13 @@ test('HTTP-Durchgang: Login, Beitritt, Bewertung, Long-Poll, Auflösung, Neustar
       assert.equal(res.status, 200, p);
     }
     assert.equal((await fetch(base + '../server.js')).status, 404);
+    // vertippt: Schrägstrich am Ende und Großschreibung führen trotzdem zur Seite
+    const slash = await fetch(base + 'leinwand/', { redirect: 'manual' });
+    assert.equal(slash.status, 301);
+    assert.equal(slash.headers.get('location'), '/leinwand');
+    assert.equal((await fetch(base + 'Leinwand')).status, 200);
+    const query = await fetch(base + 'admin/?x=1', { redirect: 'manual' });
+    assert.equal(query.headers.get('location'), '/admin?x=1');
 
     // Admin
     assert.equal((await api('api/state?mode=admin')).status, 401);

@@ -132,21 +132,50 @@ export function label(w, { size = '' } = {}) {
   const facts = [...(w.facts || [])];
   return `
     <div class="label ${size}">
-      <div class="label-frame">
-        <h2 class="label-name">${esc(w.name)}</h2>
-        ${w.vintage ? `<p class="label-vintage">${w.vintage}</p>` : ''}
-        <p class="label-origin"><span>${esc(w.region)}</span><span>${esc(w.country)}</span></p>
-        ${w.grapes ? `<p class="label-grapes">${esc(w.grapes)}</p>` : ''}
-        ${
-          facts.length || w.pairing
-            ? `<dl class="label-facts">
-                ${facts.map((f) => `<div><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd></div>`).join('')}
-                ${w.pairing ? `<div><dt>Passt zu</dt><dd>${esc(w.pairing)}</dd></div>` : ''}
-              </dl>`
-            : ''
-        }
-        <p class="label-volume">${esc(w.type)}<span class="dot" aria-hidden="true"></span>${esc(w.volume)}</p>
-      </div>
+      <h2 class="label-name">${esc(w.name)}${w.vintage ? ` <span class="label-vintage">${w.vintage}</span>` : ''}</h2>
+      <p class="label-origin"><span>${esc(w.region)}</span><span>${esc(w.country)}</span>${w.grapes ? `<span>${esc(w.grapes)}</span>` : ''}</p>
+      ${
+        facts.length || w.pairing
+          ? `<dl class="label-facts">
+              ${facts.map((f) => `<div><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd></div>`).join('')}
+              ${w.pairing ? `<div><dt>Passt zu</dt><dd>${esc(w.pairing)}</dd></div>` : ''}
+            </dl>`
+          : ''
+      }
+      <p class="label-volume">${esc(w.type)}<span class="dot" aria-hidden="true"></span>${esc(w.volume)}</p>
+    </div>`;
+}
+
+// --- Adventskalender: ein Türchen je Wein ---
+
+const DOOR_WORD = { waiting: 'noch zu', open: 'läuft gerade', revealed: 'aufgelöst' };
+
+// Kleines Türchen mit Nummer, etwa in Listen
+export function doorTile(pos, status = 'waiting', cls = '') {
+  return `<span class="door-tile is-${status || 'waiting'}${cls ? ` ${cls}` : ''}" aria-hidden="true">${pos}</span>`;
+}
+
+// Der ganze Kalender. Hinter offenen und aufgelösten Türchen steht die Flasche.
+export function calendar(program, cls = '') {
+  return `<ol class="calendar${program.length === 6 ? ' is-six' : ''}${cls ? ` ${cls}` : ''}" aria-label="Die Weine des Abends">${program
+    .map((p) => {
+      const st = p.status || 'waiting';
+      return `<li class="cal-door is-${st}">
+        <span class="cal-niche">${st !== 'waiting' ? `<img src="${esc(p.image)}" alt="" width="118" height="420">` : ''}</span>
+        <span class="cal-panel" aria-hidden="true"><b>${p.pos}</b></span>
+        <span class="sr-only">Türchen ${p.pos}: ${st !== 'waiting' ? `${esc(p.name)}, ${DOOR_WORD[st]}` : DOOR_WORD.waiting}</span>
+      </li>`;
+    })
+    .join('')}</ol>`;
+}
+
+// Großes Türchen zum aktuellen Wein: angelehnt, solange bewertet wird, weit offen nach der Auflösung.
+export function doorScene(w, pos, { state = 'open', size = '', caption = '' } = {}) {
+  return `
+    <div class="scene is-${state}${size ? ` ${size}` : ''}">
+      <div class="scene-niche">${bottle(w, 'scene-bottle')}</div>
+      <div class="scene-door" aria-hidden="true"><b>${pos}</b></div>
+      ${caption ? `<div class="scene-cap">${caption}</div>` : ''}
     </div>`;
 }
 
@@ -211,12 +240,24 @@ export function layoutPriceLine(root) {
     if (!width) continue;
     const items = $$('.pl-tip', list).sort((a, b) => parseFloat(a.style.getPropertyValue('--x')) - parseFloat(b.style.getPropertyValue('--x')));
     const rowsRight = [];
-    const gap = 6;
+    const gap = 10;
+    // Der Strahl des echten Preises läuft durch alle Reihen; kein Namensschild soll ihn verdecken.
+    const real = $('.pl-real', fig);
+    const rx = real ? (parseFloat(real.style.getPropertyValue('--x')) / 100) * width : null;
+    const clear = 8;
     for (const li of items) {
       const name = $('.pl-name', li);
       const w = name.getBoundingClientRect().width;
       const cx = (parseFloat(li.style.getPropertyValue('--x')) / 100) * width;
       let left = Math.min(Math.max(cx - w / 2, 0), width - w);
+      if (rx !== null && left < rx + clear && left + w > rx - clear) {
+        const toLeft = rx - clear - w;
+        const toRight = rx + clear;
+        const fitsLeft = toLeft >= 0;
+        const fitsRight = toRight + w <= width;
+        if (fitsLeft && (!fitsRight || Math.abs(toLeft - left) <= Math.abs(toRight - left))) left = toLeft;
+        else if (fitsRight) left = toRight;
+      }
       let row = rowsRight.findIndex((r) => left >= r + gap);
       if (row === -1) {
         row = rowsRight.length;
@@ -367,27 +408,27 @@ export function finaleBlock(f, { meId = null, wines = {} } = {}) {
       <section class="f-sec f-awards">
         ${
           f.oracle.length
-            ? `<div class="award"><h3>Preis-Orakel</h3><p class="award-name">${esc(f.oracle[0].name)}</p>
-                <p class="award-why">lag im Schnitt nur ${pct(f.oracle[0].mape)} daneben</p>
+            ? `<div class="award"><h3 class="award-name">${esc(f.oracle[0].name)}</h3>
+                <p class="award-why"><strong>Preis-Orakel:</strong> im Schnitt nur ${pct(f.oracle[0].mape)} daneben</p>
                 <ol class="award-list">${f.oracle.slice(1, 6).map((o) => `<li><span>${esc(o.name)}</span><span>${pct(o.mape)}</span></li>`).join('')}</ol></div>`
             : ''
         }
         ${
           f.nose.length
-            ? `<div class="award"><h3>Spürnase</h3><p class="award-name">${esc(f.nose[0].name)}</p>
-                <p class="award-why">${pct(f.nose[0].quote)} der Aromen getroffen</p></div>`
+            ? `<div class="award"><h3 class="award-name">${esc(f.nose[0].name)}</h3>
+                <p class="award-why"><strong>Spürnase:</strong> ${pct(f.nose[0].quote)} der Aromen getroffen</p></div>`
             : ''
         }
         ${
           f.value.length
-            ? `<div class="award"><h3>Preis-Leistungs-Sieger</h3><p class="award-name is-wine">${esc(f.value[0].name)}</p>
-                <p class="award-why">${one(f.value[0].avgOverall)} Sterne für ${euro(f.value[0].price)}</p></div>`
+            ? `<div class="award"><h3 class="award-name is-wine">${esc(f.value[0].name)}</h3>
+                <p class="award-why"><strong>Preis-Leistungs-Sieger:</strong> ${one(f.value[0].avgOverall)} Sterne für ${euro(f.value[0].price)}</p></div>`
             : ''
         }
         ${
           f.surprise
-            ? `<div class="award"><h3>Überraschung des Abends</h3><p class="award-name is-wine">${esc(f.surprise.name)}</p>
-                <p class="award-why">geschätzt ${euro(f.surprise.avgGuess)}, kostet ${euro(f.surprise.price)}</p></div>`
+            ? `<div class="award"><h3 class="award-name is-wine">${esc(f.surprise.name)}</h3>
+                <p class="award-why"><strong>Überraschung des Abends:</strong> geschätzt ${euro(f.surprise.avgGuess)}, kostet ${euro(f.surprise.price)}</p></div>`
             : ''
         }
       </section>
@@ -405,7 +446,7 @@ export function joinUrl() {
   return new URL('./', location.href).href;
 }
 
-export function qrSvg(text, { dark = '#2b1418', light = '#f3e9dd' } = {}) {
+export function qrSvg(text, { dark = '#1f3557', light = '#ffffff' } = {}) {
   if (typeof window.qrcode !== 'function') return '';
   const qr = window.qrcode(0, 'M');
   qr.addData(text);

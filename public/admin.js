@@ -1,5 +1,5 @@
 import {
-  $, $$, esc, euro, api, startPolling, setTint, bottle, glasses, ICON, joinUrl, qrSvg, tipList, averages, one,
+  $, $$, esc, euro, api, startPolling, setTint, bottle, glasses, ICON, joinUrl, qrSvg, tipList, averages, one, doorTile,
 } from './common.js';
 
 const app = $('#app');
@@ -125,7 +125,7 @@ function render() {
         ${bottle(curWine, 'now-bottle')}
         <div>
           <h2 class="now-name">${esc(curWine.name)}${curWine.vintage ? ` <span>${curWine.vintage}</span>` : ''}</h2>
-          <p class="now-pos">Wein ${cur.pos} von ${cur.total}<span class="chip-status is-${cur.status}">${STATUS[cur.status]}</span></p>
+          <p class="now-pos">Türchen ${cur.pos} von ${cur.total}<span class="chip-status is-${cur.status}">${STATUS[cur.status]}</span></p>
         </div>
       </div>
       <div class="progress">${glasses(cur.votes, cur.expected)}</div>
@@ -175,7 +175,7 @@ function render() {
       <ol class="order">${view.wines
         .map(
           (w, i) => `<li class="${cur && cur.wine.id === w.id ? 'is-current' : ''}" style="--tint:${esc(w.tint)}">
-            <span class="pg-pos">${i + 1}</span>
+            ${doorTile(i + 1, w.status, 'pg-pos')}
             <img class="pg-bottle" src="${esc(w.image)}" alt="" width="24" height="86">
             <span class="order-main"><span class="pg-name">${esc(w.name)}${w.vintage ? ` <span class="pg-vintage">${w.vintage}</span>` : ''}</span>
               <span class="order-meta"><span class="chip-status is-${w.status}">${STATUS[w.status]}</span>${w.status !== 'waiting' ? `<span>${w.votes} Wertungen</span>` : ''}${showPrices ? `<span class="num">${euro(w.price)}</span>` : ''}${w.stats && w.stats.avg.overall !== null && w.status === 'revealed' ? `<span>Ø ${one(w.stats.avg.overall)}</span>` : ''}</span></span>

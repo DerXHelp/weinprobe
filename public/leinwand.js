@@ -1,10 +1,11 @@
 // Präsentationsmodus für Fernseher oder Beamer.
 // Folgt dem Abend von selbst; gesteuert wird ausschließlich vom Handy der Gastgeberin.
 import {
-  $, $$, esc, pct, one, startPolling, setTint, label, bottle, glasses, joinUrl, qrSvg, resultsBlock, layoutPriceLine, playReveal,
-  finaleBlock, starMeter, reducedMotion,
+  $, $$, esc, pct, one, startPolling, setTint, label, glasses, joinUrl, qrSvg, resultsBlock, layoutPriceLine, playReveal,
+  finaleBlock, starMeter, reducedMotion, calendar, doorScene,
 } from './common.js';
 
+window.tvStarted = true; // Gegenprobe zum Hinweis für alte Browser in leinwand.html
 const app = $('#app');
 const status = $('#status');
 let view = null;
@@ -63,9 +64,7 @@ function renderLobby() {
       <div class="tv-lobby-main">
         <h1 class="title">Weinprobe</h1>
         <p class="lead">${view.program.length} Weine, ein Abend. Handy raus, Code scannen, Namen antippen.</p>
-        <ul class="lineup is-tv" aria-label="Die Weine des Abends">${view.program
-          .map((p) => `<li style="--tint:${esc(p.tint)}"><img src="${esc(p.image)}" alt="${esc(p.name)}" width="118" height="420"></li>`)
-          .join('')}</ul>
+        ${calendar(view.program, 'is-tv')}
       </div>
       <aside class="tv-join">
         <div class="qr-wrap is-large">${qrSvg(url)}</div>
@@ -94,13 +93,13 @@ const STEPS = [
   ['Nachklingen', 'Nach dem Schlucken still mitzählen: Wie lange bleibt der Geschmack?'],
 ];
 
-function slideLabel(w) {
+function slideLabel(w, pos) {
   return {
     id: 'etikett',
     label: 'Etikett',
     html: `
       <div class="sl-etikett">
-        <div class="tv-bottle">${bottle(w, 'bottle is-tv')}</div>
+        ${doorScene(w, pos, { size: 'is-tv' })}
         <div class="tv-label">${label(w, { size: 'is-tv' })}</div>
         <p class="tv-intro">${esc(w.intro)}</p>
       </div>`,
@@ -202,14 +201,14 @@ function progressHtml(cur) {
 function renderOpen() {
   const cur = view.current;
   const w = cur.wine;
-  const slides = [slideLabel(w), slideMap(w), slideGlass(w), slideSteps(), slideStandings()].filter(Boolean);
+  const slides = [slideLabel(w, cur.pos), slideMap(w), slideGlass(w), slideSteps(), slideStandings()].filter(Boolean);
   app.innerHTML = `
     <section class="tv-show">
       <div class="tv-stage" id="stage">${slides
         .map((s, i) => `<div class="slide${i === 0 ? ' is-on' : ''}" data-slide="${s.id}"${i ? ' aria-hidden="true"' : ''}>${s.html}</div>`)
         .join('')}</div>
       <footer class="tv-band">
-        <p class="tv-band-pos">Wein ${cur.pos} von ${cur.total}</p>
+        <p class="tv-band-pos">Türchen ${cur.pos} von ${cur.total}</p>
         <div class="tv-band-progress progress is-tv" id="progress">${progressHtml(cur)}</div>
         <ol class="tv-dots" aria-hidden="true">${slides.map((s, i) => `<li class="${i === 0 ? 'is-on' : ''}">${esc(s.label)}</li>`).join('')}</ol>
         <div class="tv-mini-join">${qrSvg(joinUrl())}<span>Noch nicht dabei? Scannen.</span></div>
@@ -297,12 +296,14 @@ function renderRevealed() {
   app.innerHTML = `
     <section class="tv-revealed">
       <header class="tv-rhead">
-        ${bottle(w, 'tv-rbottle')}
-        <div><h1 class="tv-rname">${esc(w.name)}${w.vintage ? ` <span>${w.vintage}</span>` : ''}</h1><p class="tv-pos">Wein ${cur.pos} von ${cur.total} · Auflösung</p></div>
+        ${doorScene(w, cur.pos, { state: 'revealed', size: 'is-mini' })}
+        <div><h1 class="tv-rname">${esc(w.name)}${w.vintage ? ` <span>${w.vintage}</span>` : ''}</h1><p class="tv-pos">Türchen ${cur.pos} von ${cur.total} · Auflösung</p></div>
       </header>
       <div id="reveal" class="tv-results">${resultsBlock(res)}</div>
     </section>`;
   layoutPriceLine(app);
+  const age = Date.now() + (view.clockOffset || 0) - (cur.revealedAt || 0);
+  if (!reducedMotion() && cur.revealedAt && age < 4000) $('.scene', app)?.classList.add('is-swinging');
   playReveal($('#reveal'), cur.revealedAt, view.clockOffset);
 }
 
@@ -315,6 +316,8 @@ function renderFinale(keepStatic) {
       <h1 class="title">Finale</h1>
       ${finaleBlock(view.finale, { wines })}
     </section>`;
+  // Am Ende ist der Kalender ganz geöffnet: alle Türchen offen, hinter jedem die Flasche.
+  $('.finale', app)?.insertAdjacentHTML('beforeend', calendar(view.program, 'is-tv'));
   if (!keepStatic) playFinale($('.finale', app), view.finaleAt);
 }
 
@@ -356,7 +359,8 @@ function fitToScreen() {
   const fits = (px) => {
     root.style.fontSize = `${px}px`;
     layoutPriceLine(app);
-    return content.getBoundingClientRect().height + pad <= innerHeight;
+    // Höhe und Breite: Auf kleineren Fernsehern würde sonst die Leiste unten seitlich überstehen.
+    return content.getBoundingClientRect().height + pad <= innerHeight && app.scrollWidth <= app.clientWidth + 1;
   };
   if (fits(max)) return;
   let lo = 10;

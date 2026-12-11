@@ -1,316 +1,297 @@
 ---
 name: Weinprobe
-description: Begleiter für einen Weinprobe-Abend – Gast am Handy, Gastgeberin am Handy, Präsentation am Fernseher.
+description: Ein Weinprobe-Abend als Adventskalender – Gast und Gastgeberin am Handy, Präsentation am Fernseher.
 colors:
-  tint-default: "#7a1f33"
-  base: "#1c070c"
-  ground: "#2f0d16"
-  raised: "#3a1820"
-  cream: "#f3e9dd"
-  ink: "#2b1418"
-  ink-2: "#694842"
-  brass: "#c9a45c"
-  brass-hi: "#e3c681"
-  text-2: "#d5b6b0"
-  line: "rgb(243 233 221 / 0.17)"
-  line-strong: "rgb(243 233 221 / 0.38)"
-  wine: "#8d3e50"
-  danger: "#f0998a"
-  ok: "#b5d397"
+  red: "#c8323b"
+  red-hi: "#ad2730"
+  night: "#1f3557"
+  night-2: "#2b4672"
+  niche: "#13233c"
+  gold: "#e8b04b"
+  gold-hi: "#f5c96a"
+  ground: "#eef2f6"
+  card: "#ffffff"
+  ink: "#1f3557"
+  ink-2: "#4f6585"
+  ink-3: "#8394ad"
+  placeholder: "#5d7093"
+  line: "#e3e9f1"
+  line-2: "#cfd9e6"
+  on-night-2: "#c9d6ea"
+  on-night-3: "#8fa3c2"
+  line-night: "rgb(255 255 255 / 0.16)"
 typography:
   display:
-    fontFamily: "Bodoni Moda, Bodoni 72, Didot, Georgia, serif"
-    fontSize: "clamp(44px, 12vw, 64px)"
-    fontWeight: 500
+    fontFamily: "Gloock, Georgia, serif"
+    fontSize: "clamp(46px, 13vw, 62px)"
+    fontWeight: 400
+    lineHeight: 1.02
+    letterSpacing: "-0.01em"
+  door-numeral:
+    fontFamily: "Gloock, Georgia, serif"
+    fontSize: "150px"
+    fontWeight: 400
     lineHeight: 1
-    letterSpacing: "0.07em"
-  wine-name:
-    fontFamily: "Bodoni Moda, Bodoni 72, Didot, Georgia, serif"
-    fontSize: "clamp(19px, 5.4vw, 25px)"
-    fontWeight: 500
-    lineHeight: 1.14
-    letterSpacing: "0.085em"
-  vintage:
-    fontFamily: "Bodoni Moda, Bodoni 72, Didot, Georgia, serif"
-    fontSize: "38px"
-    fontWeight: 500
+  price:
+    fontFamily: "Gloock, Georgia, serif"
+    fontSize: "46px"
+    fontWeight: 400
     lineHeight: 1
-  numeral:
-    fontFamily: "Bodoni Moda, Bodoni 72, Didot, Georgia, serif"
-    fontSize: "44px"
-    fontWeight: 500
-    lineHeight: 1.1
     fontFeature: "lnum, tnum"
+  wine-name:
+    fontFamily: "Gloock, Georgia, serif"
+    fontSize: "clamp(25px, 7vw, 29px)"
+    fontWeight: 400
+    lineHeight: 1.1
   headline:
-    fontFamily: "Bodoni Moda, Bodoni 72, Didot, Georgia, serif"
-    fontSize: "25px"
-    fontWeight: 500
-    lineHeight: 1.2
-    letterSpacing: "0.01em"
-  title:
-    fontFamily: "Bodoni Moda, Bodoni 72, Didot, Georgia, serif"
-    fontSize: "21px"
-    fontWeight: 500
+    fontFamily: "Figtree, system-ui, sans-serif"
+    fontSize: "20px"
+    fontWeight: 800
     lineHeight: 1.25
   lead:
-    fontFamily: "Jost, Futura, Avenir Next, system-ui, sans-serif"
-    fontSize: "19px"
+    fontFamily: "Figtree, system-ui, sans-serif"
+    fontSize: "18px"
     fontWeight: 400
-    lineHeight: 1.45
+    lineHeight: 1.5
   body:
-    fontFamily: "Jost, Futura, Avenir Next, system-ui, sans-serif"
+    fontFamily: "Figtree, system-ui, sans-serif"
     fontSize: "17px"
     fontWeight: 400
     lineHeight: 1.5
     fontFeature: "lnum"
-  button:
-    fontFamily: "Jost, Futura, Avenir Next, system-ui, sans-serif"
-    fontSize: "16px"
-    fontWeight: 600
-    lineHeight: 1.1
-    letterSpacing: "0.02em"
-  label-caps:
-    fontFamily: "Jost, Futura, Avenir Next, system-ui, sans-serif"
-    fontSize: "12.5px"
+  meta:
+    fontFamily: "Figtree, system-ui, sans-serif"
+    fontSize: "15.5px"
     fontWeight: 500
-    lineHeight: 1.4
-    letterSpacing: "0.14em"
+    lineHeight: 1.45
+  label:
+    fontFamily: "Figtree, system-ui, sans-serif"
+    fontSize: "13.5px"
+    fontWeight: 500
+    lineHeight: 1.3
 rounded:
-  label: "3px"
-  sm: "10px"
-  md: "12px"
-  lg: "16px"
+  door-tile: "7px"
+  door: "9px"
+  control: "10px"
+  input: "12px"
+  button: "14px"
+  card: "16px"
   pill: "999px"
 spacing:
-  row: "10px"
-  stack: "14px"
-  gutter: "20px"
-  section: "30px"
+  xs: "4px"
+  sm: "8px"
+  md: "10px"
+  card-gap: "14px"
+  gutter: "16px"
+  card-pad: "18px"
+  section: "22px"
 components:
   button-primary:
-    backgroundColor: "{colors.brass}"
-    textColor: "{colors.ink}"
-    typography: "{typography.button}"
-    rounded: "{rounded.md}"
-    padding: "0 24px"
-    height: "52px"
+    backgroundColor: "{colors.red}"
+    textColor: "{colors.card}"
+    rounded: "{rounded.button}"
+    padding: "0 22px"
+    height: "54px"
+    typography: "{typography.body}"
   button-primary-hover:
-    backgroundColor: "{colors.brass-hi}"
-    textColor: "{colors.ink}"
+    backgroundColor: "{colors.red-hi}"
   button-ghost:
-    backgroundColor: "transparent"
-    textColor: "{colors.cream}"
-    rounded: "{rounded.md}"
-    padding: "0 24px"
-    height: "52px"
+    backgroundColor: "{colors.card}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.button}"
+    padding: "0 22px"
+    height: "54px"
   button-small:
-    rounded: "{rounded.sm}"
+    rounded: "11px"
     padding: "0 14px"
-    height: "40px"
-  chip-aroma:
-    backgroundColor: "transparent"
-    textColor: "{colors.cream}"
-    rounded: "{rounded.pill}"
-    padding: "0 17px"
     height: "42px"
-  chip-aroma-selected:
-    backgroundColor: "{colors.brass}"
-    textColor: "{colors.ink}"
   input-text:
-    textColor: "{colors.cream}"
-    rounded: "{rounded.md}"
-    padding: "14px 16px"
-  price-input:
-    backgroundColor: "transparent"
-    textColor: "{colors.cream}"
-    typography: "{typography.numeral}"
-    rounded: "0"
-  label-card:
-    backgroundColor: "{colors.cream}"
+    backgroundColor: "{colors.card}"
     textColor: "{colors.ink}"
-    rounded: "{rounded.label}"
-    padding: "5px"
-  panel-now:
-    backgroundColor: "{colors.raised}"
-    rounded: "{rounded.lg}"
-    padding: "20px"
+    rounded: "{rounded.input}"
+    padding: "14px 16px"
+  card:
+    backgroundColor: "{colors.card}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.card}"
+    padding: "18px"
+  card-night:
+    backgroundColor: "{colors.night}"
+    textColor: "{colors.on-night-2}"
+    rounded: "{rounded.card}"
+    padding: "18px"
+  chip:
+    backgroundColor: "{colors.card}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.pill}"
+    padding: "0 16px"
+    height: "42px"
+  chip-selected:
+    backgroundColor: "{colors.night}"
+    textColor: "{colors.card}"
+  door-tile:
+    backgroundColor: "{colors.night}"
+    textColor: "{colors.gold}"
+    rounded: "{rounded.door-tile}"
+    width: "34px"
+    height: "40px"
+  door-tile-open:
+    backgroundColor: "{colors.red}"
+    textColor: "{colors.gold-hi}"
 ---
 
 # Design System: Weinprobe
 
 ## Overview
 
-**Creative North Star: "Der Wein ist der Bildschirm"**
+**Creative North Star: „Der Adventskalender im hellen Wohnzimmer"**
 
-Die Fläche ist tiefes, dunkles Bordeaux und nimmt bei jedem Wein dessen Glasfarbe an. Darauf liegt ein cremefarbenes Etikett mit doppelter Haarlinie, das die Fakten trägt wie eine echte Flaschenbeschriftung. Messing ist das einzige Signal: Sterne, gewählte Chips, Hauptknopf, Sieger und der Preis-Marker. Alles andere ist Creme in abgestuften Deckkräften.
+Sechs Weine, sechs Türchen. Jeder Wein steckt hinter einem nummerierten Türchen eines nachtblauen Kalenders; die Auflösung öffnet es. Der Grund ist ein helles Eisblau, darauf liegen weiße Karten wie aus Karton. Wo der Abend feierlich wird (Kalender, Moderationsleiste, Preis-Strahl, Auszeichnungen, Leiste am Fernseher), wechselt die Fläche in Nachtblau mit einem fein gedruckten Sternenmuster. Rot und Gold sind die Farben der Türchen und tauchen sonst nur sparsam auf.
 
-Die App tritt zurück. Keine Karten-Raster, kein Neon, kein Konfetti. Trennung entsteht durch Haarlinien und Abstand, nicht durch Kästen. Drei Oberflächen teilen ein Stylesheet: Gast (Handy, eine Spalte), Steuerung (Handy, Panels) und Leinwand (TV, dieselbe Welt im Raummaßstab).
+Die Stimmung ist gemütlich-winterlich und fröhlich, für einen normal hellen Raum gebaut: hoher Kontrast, große Bedienflächen, kein Dunkelmodus. Abgelehnt sind der dunkle, gediegene Weinkeller und die bunte Quiz-App mit Konfetti.
+
+Alle drei Oberflächen (Gast, Gastgeberin, Fernseher) teilen ein Stylesheet und dieselben Bausteine. Der Fernseher spielt dieselbe Welt im Raummaßstab: Maße in rem, die Grundschrift wird so gewählt, dass die Seite 1920×1080 genau füllt und nie scrollt.
 
 **Key Characteristics:**
-- Fläche je Wein getönt über `--tint`, sanft überblendet (1,4 s).
-- Bodoni Moda in gesperrten Versalien für Weinnamen, Kursive für Jahrgang und Zitate; Jost für alles Bedienbare.
-- Messing als einziger Akzent, Creme-Linien statt Flächen.
-- Gestaffelte Auflösung als Höhepunkt, Preis-Strahl als Signatur.
-- Dunkel, kontrastreich, große Tippflächen für wenig Licht.
+- Eisblauer Grund, weiße Karten, nachtblaue „Nacht"-Flächen mit Punkt-Sternenhimmel.
+- Türchen mit gestrichelter Goldstanzung und Gloock-Ziffer; geöffnet ist das Türchen rot.
+- Gloock für Ziffern, Weinnamen, Preise und Titel; Figtree für alles Bedienbare.
+- Bewegung erzählt: Das Türchen schwingt auf, Ergebnisse bauen sich gestaffelt auf, der echte Preis fällt als goldener Stern herein.
 
 ## Colors
 
-Ein dunkler, warmer Grund, der je Wein die Farbe wechselt; Creme für Text und Etikett, Messing als einziger Akzent.
+Ein kühles, helles Grundgerüst aus Eisblau, Weiß und Nachtblau, belebt von zwei warmen Türchenfarben.
 
 ### Primary
-- **Messing** (`brass`): Hauptknopf, gefüllte Sterne, gewählte Aromen-Chips, Linie des echten Preises, Sieger-Namensschild, Auswahlfarbe, Cursor.
-- **Helles Messing** (`brass-hi`): Hover des Hauptknopfs, Fokusring, Raute am Preis-Marker, Sieger in Listen, echter Preis als Zahl, Trommelwirbel-Text, Status „läuft“.
+- **Türchenrot** (#c8323b): Sterne (Bewertung und Durchschnitt), das laufende Türchen, der Hauptknopf, das Aktuelle (Kartennadel, Reihenfolge, Status „offen"). Funktional außerdem Fehlertext und Gefahrenzone.
+- **Tiefes Türchenrot** (#ad2730): nur Hover und Schatten des Hauptknopfs.
+
+### Secondary
+- **Nachtblau** (#1f3557): Kalender, Nacht-Karten, Toast, gewählte Chips, Fokusring auf hellem Grund. Zugleich die Textfarbe (ink).
+- **Türchenblau** (#2b4672): geschlossene Türchen im Kalender.
+- **Nische** (#13233c): Innenraum hinter dem Türchen, in dem die Flasche steht.
+
+### Tertiary
+- **Stanzgold** (#e8b04b): gestrichelte Türchenkante, Ziffern geschlossener Türchen, Siegerfläche, Fokusring auf Nachtblau.
+- **Kerzengold** (#f5c96a): Ziffern offener Türchen, der echte Preis, Auszeichnungsnamen, Trophäen. Auch als warmer Lichtschein (24 % Deckkraft) unten in offenen Nischen.
 
 ### Neutral
-- **Weinfläche** (`ground`): Seitenhintergrund, Kopfzeile und Aktionsleiste. Berechnet als `color-mix(in oklab, var(--tint) 24%, var(--base))`; der Wert oben gilt für die Standardtönung.
-- **Tiefgrund** (`base`): fast schwarzes Bordeaux, Basis der Mischung.
-- **Angehobene Fläche** (`raised`): 5 % Creme über der Weinfläche, nur für das „Jetzt“-Panel der Steuerung.
-- **Creme** (`cream`): Text, Etikett, Statusmeldung, QR-Hintergrund.
-- **Gedämpfter Text** (`text-2`): 74 % Creme in die Tönung gemischt; Zweittext, Hinweise, Ränge.
-- **Haarlinie** (`line`) und **kräftige Linie** (`line-strong`): Creme mit 17 % bzw. 38 % Deckkraft. Zeilentrenner, Rahmen von Ghost-Knopf, Chips und Feldern, Preis-Achse.
-- **Tinte** (`ink`) und **blasse Tinte** (`ink-2`): Text auf Creme (Etikett, Messingknopf); `ink-2` für die Versalienzeilen des Etiketts.
-- **Glasfüllung** (`wine`): Tönung plus 14 % Weiß, nur in den Glas-Icons des Fortschritts.
+- **Eisblau** (#eef2f6): Seitengrund, Kopfzeile, Verlauf hinter der Aktionsleiste.
+- **Karton** (#ffffff): alle Karten, Felder, Ghost-Knöpfe, Chips.
+- **Zweite Ebene** (#4f6585): Untertitel, Herkunft, Fakten-Beschriftungen, Hinweise.
+- **Dritte Ebene** (#8394ad): leere Sternumrisse, leere Gläser, aufgelöste Kleintürchen. Nicht für Fließtext.
+- **Platzhalter** (#5d7093): Platzhalter in Feldern.
+- **Linie** (#e3e9f1) und **Feste Linie** (#cfd9e6): Trenner in Karten bzw. Feldränder und Seitentrenner.
+- **Auf Nacht** (#c9d6ea, #8fa3c2) und **Nachtlinie** (Weiß 16 %): Text zweiter/dritter Ebene und Trenner auf Nachtblau.
 
-### Semantic
-- **Fehler** (`danger`): Formularfehler, Gefahrenknopf, Gefahrenbereich der Steuerung.
-- **Erledigt** (`ok`): Status „aufgelöst“, Häkchen bei „hat bewertet“.
+**Weinfarbe als Daten.** Jeder Wein bringt seine eigene Tönung mit (`--tint`, aus den Weindaten). Sie füllt ausschließlich die Gläser der Fortschrittsanzeige, damit das Glas die echte Farbe des Weins zeigt. Sie ist keine Themenfarbe und färbt keine Fläche, Schrift oder Kante.
 
 ### Named Rules
-**The Glass Colour Rule.** Jeder Wein bringt seine Tönung als Hex-Wert mit (`tint` in den Weindaten), gesetzt per `setTint()` auf `--tint` am Wurzelelement. Fläche, Zweittext, Glasfüllung, Jahrgangsziffer (72 % Tönung in Tinte) und die aktuelle Zeile der Reihenfolge (26 % Tönung) leiten sich daraus ab. Nie eine Wein-Farbe direkt in ein Bauteil schreiben; immer über `--tint`. Ohne aktuellen Wein und im Finale gilt die Standardtönung.
+**Die Goldregel.** Gold steht nur auf Nachtblau oder als Fläche mit nachtblauer Schrift (Sieger, Platz 1). Nie goldene Schrift auf Weiß oder Eisblau.
 
-**The One Metal Rule.** Messing ist der einzige Akzent. Es markiert Wahl, Wert und Sieg, nie Dekoration. Keine zweite Akzentfarbe, keine farbigen Leuchteffekte.
+**Die Türchenrot-Regel.** Rot markiert Sterne, das Aktuelle und die eine nächste Aktion. Je Karte bzw. Aktionsleiste höchstens ein roter Knopf; die Gastseite hat genau einen.
+
+**Die Nachtregel.** Nachtblaue Flächen tragen immer den Punkt-Sternenhimmel (Weiß 13 %, Raster 22 px). Darauf steht Text in Weiß oder den Auf-Nacht-Tönen.
 
 ## Typography
 
-**Display Font:** Bodoni Moda (selbst gehostet, variabel 400–900, mit Kursive; Fallback Bodoni 72, Didot, Georgia)
-**Body Font:** Jost (selbst gehostet, variabel 100–900; Fallback Futura, Avenir Next, system-ui)
+**Display Font:** Gloock (mit Georgia), selbst gehostet, nur Schnitt 400
+**Body Font:** Figtree variabel (mit system-ui), selbst gehostet, 400 bis 800
 
-**Character:** Eine kontrastreiche Didone wie auf einem Weinetikett, daneben eine geometrische Grotesk, die ruhig und gut lesbar bedient.
+**Character:** Gloock ist die gedruckte Kalenderschrift: kontrastreiche Ziffern, Weinnamen und Preise mit Festtagsgewicht. Figtree ist freundlich und gut lesbar; Gewicht 800 trägt Abschnittsüberschriften und Knöpfe, damit Gloock die einzige Zierschrift bleibt.
 
 ### Hierarchy
-- **Display** (Bodoni 500, Versalien, gesperrt): Seitentitel bei Beitritt, Lobby, Login und Finale; Steuerung kleiner (34–46px).
-- **Weinname** (Bodoni 500, Versalien, gesperrt): auf dem Etikett und als Titel der Leinwand-Auflösung.
-- **Jahrgang** (Bodoni kursiv 500): große Ziffer auf dem Etikett, in Tönung gefärbt.
-- **Ziffer** (Bodoni 500, Versalziffern, tabellarisch): Preis-Eingabe, echter Preis (42px, Messing), Ränge, Mittelwerte.
-- **Headline** (Bodoni 500): Abschnittstitel wie „Deine Bewertung“.
-- **Title** (Bodoni 500, 19–23px): Feldüberschriften (Aromen, Preis, Gesamteindruck), Abschnitte der Auflösung und des Finales.
-- **Kursive Stimme** (Bodoni kursiv 400, 17–24px): Rebsorten, Untertitel, Gesamteindruck-Wort, Notizen-Zitate, Trommelwirbel.
-- **Lead / Body** (Jost 400): Fließtext mit Versalziffern; Einführungstexte maximal 62ch.
-- **Button** (Jost 600, leicht gesperrt).
-- **Versalienzeile** (Jost 500, 11–13px, gesperrt .12–.16em): Herkunft, Faktenbezeichner und Volumen auf dem Etikett, Status-Chips, Programmstatus, Spaltenköpfe der Steuerung.
+- **Display** (Gloock 400, clamp(46px, 13vw, 62px), 1.02): Seitentitel (Beitritt, Lobby, Finale). Am Fernseher 6rem.
+- **Türchenziffer** (Gloock 400, 150px im großen Türchen, 46px im Kalender, 21px im Kleintürchen): immer gold.
+- **Preis** (Gloock 400, 46px, 1): Preiseingabe und echter Preis; Zahlen mit Tabellenziffern.
+- **Weinname** (Gloock 400, clamp(25px, 7vw, 29px), 1.1): Weinkarte; der Jahrgang in zweiter Ebene im selben Schnitt. Auch Notizzitate (19px) und Gesamturteil-Wort (21px).
+- **Headline** (Figtree 800, 20px, 1.25): Abschnittsüberschriften in Karten („Wie schmeckt er dir?").
+- **Lead** (Figtree 400, 18px, 1.5): einleitender Satz unter Titeln, max. ~34ch.
+- **Body** (Figtree 400, 17px, 1.5): Fließtext; Intro-Absätze max. 62ch.
+- **Meta** (Figtree 500, 15.5px, 1.45): Herkunft, Hinweise, Listenwerte.
+- **Label** (Figtree 500, 13.5px, 1.3): Fakten-Beschriftungen, Volumen, Reihenfolge-Metadaten.
 
 ### Named Rules
-**The Label Voice Rule.** Bodoni gehört dem Wein: Namen, Jahrgänge, Preise, Zitate, Überschriften. Alles, was man antippt oder abliest, um zu bedienen, ist Jost.
-
-**The Numbers Rule.** Ziffern sind immer Versalziffern; in Listen, Preisen und Rängen zusätzlich tabellarisch.
+**Die Ziffernregel.** Jede Zahl, die etwas bedeutet (Türchennummer, Preis, Durchschnitt, Rang, Zähler), steht in Gloock. Bedienelemente und Listenwerte bleiben in Figtree mit Tabellenziffern.
 
 ## Layout
 
-Eine Spalte, mittig, für Gast `min(100%, 560px)`, für die Steuerung `min(100%, 760px)`, Seitenrand 20px. Abschnitte stehen 30–34px auseinander, das Programm 56px. Listen sind Zeilen mit Haarlinie unten und 9–10px Polsterung, keine Kacheln.
+Eine Spalte am Handy: Gastseite max. 560px, Steuerung max. 760px, Seitenrand 16px. Karten folgen untereinander mit 14px Abstand und 18px Innenabstand. Die Kopfzeile („Türchen 3 von 6" links, Name rechts) klebt oben auf Eisblau; die Aktionsleiste mit dem Hauptknopf klebt unten und blendet über einen 18px-Verlauf in den Grund. Darüber schiebt sich bei Bedarf der Toast von unten.
 
-Der Wein-Kopf ist ein Raster aus Flasche (32 %, ab 520px 30 %) und Etikett; nach dem Abgeben wird er kompakt (22 %, Fakten ausgeblendet). Kopfzeile oben und Aktionsleiste unten kleben und tragen die Weinfläche als Hintergrund, inklusive Safe-Area-Abständen. Ab 520px stehen die Finale-Auszeichnungen zweispaltig.
+Der Kalender ist ein Raster aus drei Spalten mit 92px Zeilen und 12px Abstand; bei sechs Weinen ein festes, unregelmäßiges Muster aus großen und kleinen Türchen wie bei einem echten Kalender. Am Fernseher werden es fünf Spalten.
 
-### Named Rules
-**The Room Scale Rule.** Die Leinwand ist auf 1920×1080 aus 2–4 m Entfernung ausgelegt und scrollt nie. Alle TV-Größen sind in `rem` angegeben; `fitToScreen` sucht per Bisektion die größte Wurzel-Schriftgröße, bei der der Inhalt in die Höhe passt (höchstens 16px in der Lobby, sonst bis 20,8px, mindestens 10px). Neue TV-Elemente deshalb immer in `rem`, nie in px. Auflösung zweispaltig (Noten und Aromen links, Preis-Strahl und Tipps rechts), Tippliste ab sieben Einträgen zweispaltig.
+Fernseher (1920×1080): zweispaltige Raster je Ansicht (Lobby, Etikett, Karte, Auflösung, Finale), unten eine nachtblaue Leiste mit Fortschritt und Seitenpunkten. Alles in rem; die Grundschrift wird per Binärsuche zwischen 10px und 16px (Lobby) bzw. 20,8px gewählt, bis Höhe und Breite passen. Die Seite scrollt nie.
 
 ## Elevation & Depth
 
-Flach mit Haarlinien. Tiefe entsteht durch Gegenstände, nicht durch Oberflächen: Flaschen haben einen Schlagschatten und eine weiche Bodenellipse, das Etikett liegt wie Papier auf dem Tisch. Bedienelemente bleiben flach.
+Zwei weiche Schattenfamilien, keine harten Kanten. Weiße Karten liegen mit einem kurzen, nachtblau getönten Schatten auf dem Eisblau; Nacht-Flächen werfen einen tieferen. Echte räumliche Tiefe gibt es nur im Kalender: Nischen sind innen abgedunkelt, Türchen drehen sich in CSS-3D um ihre linke Kante.
 
 ### Shadow Vocabulary
-- **Etikett** (`0 14px 34px -10px rgb(0 0 0 / .55), 0 2px 6px rgb(0 0 0 / .25)`): nur auf dem Etikett.
-- **Flasche** (`filter: drop-shadow(0 18px 18px rgb(0 0 0 / .5))` plus radialer Bodenschatten): Flaschenbilder in allen Größen.
-- **Schwebend** (`0 10px 30px rgb(0 0 0 / .4)`): Statusmeldung unten; großer QR auf der Leinwand ähnlich.
-- **Bereit** (`0 8px 20px -8px rgb(0 0 0 / .6)`): Hauptknopf, sobald alles ausgefüllt ist.
-- **Preis-Marker** (`0 3px 8px rgb(0 0 0 / .4)`): unter der Messingraute.
+- **Karton** (`0 1px 2px rgb(31 53 87 / .06), 0 10px 24px -14px rgb(31 53 87 / .22)`): alle weißen Karten.
+- **Nacht** (`0 12px 28px -14px rgb(19 35 60 / .55)`): Kalender, Nacht-Karten, Moderationsleiste, Fernsehleiste.
+- **Nische** (`inset 0 5px 12px rgb(0 0 0 / .5)`): Innenraum hinter Türchen.
+- **Roter Knopf** (`0 6px 14px -8px rgb(173 39 48 / .8)`): Hauptknopf; kräftiger, sobald der Bogen vollständig ist.
 
 ### Named Rules
-**The Black Shadow Rule.** Schatten sind schwarz und fallen nach unten. Keine farbigen Glows, kein Leuchten, kein Hintergrund-Weichzeichner.
+**Die Kartonregel.** Weiße Karten haben keinen Rand, nur den Kartonschatten. Ränder (1.5px) gehören Feldern, Ghost-Knöpfen und Chips.
 
 ## Shapes
 
-Weiche Rechtecke für Bedienung (12px, klein 10px, „Jetzt“-Panel 16px), Pillen für Chips und Namensschilder, ein fast eckiges Etikett (3px) mit doppelter Haarlinie als Rahmen. Die Preis-Markierung ist eine um 45° gedrehte Raute. Linien sind 1px, Fokus 2px.
+Weich gerundet, nach Größe gestaffelt: Karten 16px, Knöpfe 14px, Felder 12px, kleine Bedienflächen 10px, Türchen 9px, Kleintürchen 7px, Chips und Namensmarken als Pillen. Die wiederkehrende Form ist das Türchen: hochkant, gestrichelte Goldkante (2px, im Kleinformat 1.5px), Ziffer mittig, ein goldener Knauf rechts. Die zweite Form ist der fünfzackige Stern als Bewertung, Chip-Marke und echter Preis.
 
 ## Components
 
 ### Buttons
-- **Form:** 52px hoch, 12px Rundung; klein 40px mit 10px.
-- **Primär:** Messing mit Tinte, Hover helles Messing, beim Drücken 1px nach unten. Sobald die Bewertung vollständig ist, wechselt er auf helles Messing mit Schatten.
-- **Ghost:** transparent mit kräftiger Linie, Hover Messingrand.
-- **Gefahr:** transparent, Rand und Text in `danger`, Hover 12 % Fläche.
-- **Icon-Knopf:** 40×40, Haarlinie, Hover Messingrand. Icons sind Inline-SVG mit Kontur.
+Satt und eindeutig, mit leichtem Druck beim Antippen (1px nach unten).
+- **Shape:** 14px Rundung, 54px hoch (klein: 11px, 42px).
+- **Primary:** Türchenrot, weiße Schrift Figtree 800 17px, 22px seitlich; Hover Tiefrot.
+- **Ghost:** weiß mit fester Linie (1.5px); Hover macht die Kante nachtblau. Auf Nachtblau transparent mit weißer Kante.
+- **Danger:** weiß mit roter Kante und roter Schrift.
+- **Focus:** 3px nachtblauer Ring mit 3px Abstand, auf Nacht-Flächen gold.
 
 ### Chips
-- **Aromen-Chip:** Pille, 42px hoch, kräftige Linie; gewählt Messing mit Tinte. Das echte Checkbox-Feld liegt unsichtbar darunter, der Fokusring sitzt am Chip.
-- **Status-Chip:** kleine Pille mit Rand in Textfarbe, Versalienzeile; läuft = helles Messing, aufgelöst = `ok`, wartet = Creme 50 %.
+- **Style:** Pille, 42px hoch, weiß mit fester Linie, Figtree 600 15.5px.
+- **State:** gewählt nachtblau mit weißer Schrift und kleinem goldenen Stern vorn.
+
+### Cards / Containers
+- **Corner Style:** 16px.
+- **Background:** Karton (Weinkarte, Bewertungsbogen, Ergebnisse, Panels) oder Nacht mit Sternenhimmel (Preis-Strahl, Auszeichnungen, Gastgeberinnen-Karte).
+- **Shadow Strategy:** Karton- bzw. Nachtschatten, siehe oben.
+- **Internal Padding:** 18px; Trenner innen 1px Linie.
 
 ### Inputs / Fields
-- **Textfeld:** 7 % Creme, kräftige Linie, 12px, Jost 19px. Fokus: Messingrand und 10 % Creme statt Outline.
-- **Preis-Eingabe:** keine Box, nur eine 2px-Unterlinie, Bodoni-Ziffer 44px mit „€“ in 32px daneben; Fokus färbt die Linie Messing.
-- **Fehler:** Text in `danger` unter dem Feld bzw. über der Aktionsleiste.
+- **Style:** weiß, 1.5px feste Linie, 12px Rundung, Figtree 18px, 14px/16px Innenabstand.
+- **Focus:** Kante wird nachtblau und doppelt so kräftig (innerer 1px-Schatten).
+- **Preisfeld:** randlos mit 2px Unterstrich, Zahl in Gloock 46px, „€" in Gloock zweiter Ebene.
+- **Error:** roter Text Figtree 600 15px; in der Aktionsleiste auf weißem Kärtchen.
 
-### Etikett (Signatur)
-Creme-Karte mit 5px Rand, darin Rahmen aus Haarlinie plus innerer Doppellinie. Zentriert: Weinname in Versalien, Jahrgang groß kursiv in Tönung, Herkunft als Versalienzeile, Rebsorten kursiv, Fakten durch eine Linie abgesetzt (Versalien-Bezeichner über Bodoni-Wert), Volumen unten. Die Leinwand-Variante skaliert alles in `rem` und stellt Fakten nebeneinander.
+### Bewertungssterne
+Fünf Sterne je Kriterium, 29px (Gesamteindruck 38px) auf 42–50px Tippfläche. Leer mit Umriss dritter Ebene, gewählt rot gefüllt; beim Antippen kurz verkleinert. Durchschnitte als teilweise gefüllte Sternleiste mit Gloock-Zahl daneben.
 
-### Sternzeilen
-Zeile aus Bezeichnung (mit kleinem Untertitel) links und fünf SVG-Sternen rechts, Tippfläche 44×46px, Haarlinie unten. Leer: Kontur Creme 46 %; gewählt: Messing gefüllt; Druck skaliert auf .88. Der Gesamteindruck steht größer und darunter ein kursives Wort in hellem Messing. Mittelwerte zeigen denselben Stern als anteilig gefüllte Leiste.
+### Der Kalender (Signatur)
+Nachtblauer Block mit Sternenhimmel, darin die Türchen. Geschlossen: Türchenblau, goldene Ziffer. Laufend: das Türchen ist rot und steht angelehnt (−62°), die Flasche steht im warm beleuchteten Spalt rechts. Aufgelöst: das Türchen klappt ganz an die Kante. Im Finale sind alle Türchen offen und zeigen alle Flaschen.
 
-### Aktionsleiste
-Klebt unten, volle Breite, Weinfläche mit Haarlinie oben, Hauptknopf füllt die Zeile. Fehler stehen darüber.
+### Das große Türchen (Signatur)
+Kopf der Gastseite, wenn ein Wein läuft: rotes Türchen mit großer goldener Ziffer und Knauf, halb geöffnet (−46°), daneben die Frage in Gloock auf Nachtblau. Bei der Auflösung schwingt es in 1,6 s ganz auf (−74°), die Flasche rückt in die Mitte.
 
-### Preis-Strahl (Signatur)
-Waagerechte Achse mit Euro-Strichen. Jeder Tipp ist ein Creme-Punkt mit Namensschild (Pille), Überlappungen weichen in Reihen nach oben aus (`--row`, Reihenhöhe `--rowh`). Der echte Preis ist eine 3px-Messinglinie mit heller Messingraute. Das Schild des Siegers wird Messing mit Tinte, das eigene Schild bekommt einen kräftigeren Rand.
+### Der Preis-Strahl (Signatur)
+Auf einer Nacht-Karte: eine weiße Achse mit Euro-Marken, darüber die Tipps als weiße Namenspillen an dünnen Linien, eigener Tipp mit Goldring. Der echte Preis fällt als goldener Stern mit Goldlinie von oben herein; danach wird die Pille des Siegers gold. Darunter der echte Preis in Gloock-Gold und die Tippliste.
 
-### Tippliste
-Raster aus Rang, Name, Tipp, Abstand; Sieger mit Pokal-Icon und hellem Messing, eigener Name halbfett. Abstände tabellarisch in Zweittext.
-
-### Programmliste
-Zeilen mit Position, kleiner Flasche, Name mit Jahrgang und Status in Versalien. Aufgelöste Weine sind aufklappbar und zeigen eine kompakte Auflösung.
-
-### Finale
-Rangliste mit Rang (Bodoni), Flasche, Name und Sternleiste; Platz eins in hellem Messing. Auszeichnungen als Blöcke mit kräftiger Linie oben: Titel in Bodoni, Name groß in hellem Messing (Gast in Jost 600, Wein in Bodoni), Begründung und Liste in Zweittext. Die eigene Bilanz steht in einem umrandeten Kasten (12px).
-
-### Steuerungs-Panels
-Abschnitte mit kräftiger Linie oben und 24px Abstand. Das „Jetzt“-Panel ist die einzige Fläche: angehoben, umrandet, 16px Rundung, mit Flasche, Name, Status-Chip, zwei Spalten „Hat bewertet / Fehlt noch“ und den Aktionen. Die aktuelle Zeile der Reihenfolge ist in der Tönung hinterlegt.
-
-### Moderationsleiste
-Nur mit Admin-Cookie, in der klebenden Kopfzeile der Gastansicht unter der Zeile „Wein x von y · Name“. Ein umrandeter Kasten (Haarlinie in Messing, 16px Rundung): links der Stand in einem Satz („4 von 6 · fehlt: Boris, Karin“), rechts genau ein kleiner Knopf für den nächsten Schritt. „Auflösen“ ist Geist-Knopf, solange jemand fehlt, und wird Primärknopf, sobald alle bewertet haben.
-
-### Namensauswahl
-„Wer bist du?“ in Bodoni, darunter die eingeladenen Namen als zweispaltiges Raster aus 52px hohen Geist-Knöpfen. Wer schon beigetreten ist, fehlt im Raster. Darunter das freie Namensfeld als Ausweg.
-
-### Präsentation (Leinwand)
-Während ein Wein läuft, wechseln Seiten alle 15 s mit 0,9 s Überblendung; alle Seiten liegen im selben Rasterfeld übereinander, damit `fitToScreen` die höchste misst und nichts springt. Unten ein festes Band mit Haarlinie: „Wein x von y“ in Versalien, Gläser mit Zählzeile, die Seitennamen in Versalien (aktuelle in hellem Messing mit Unterstrich) und ein kleiner QR-Code. Haben alle bewertet, ersetzt „Alle haben bewertet. Gleich wird aufgelöst.“ (Bodoni kursiv, helles Messing) die Zählzeile.
-- **Etikett:** Flasche, Etikett, Einleitung.
-- **Herkunft:** Karte der Iberischen Halbinsel als SVG (Land in 7 % Creme, Küste als Haarlinie, Grenze gestrichelt, Ländernamen gesperrt). Frühere Weine als kleine nummerierte Kreise, verbunden durch eine gepunktete Messing-Route; der aktuelle als großer Messing-Kreis mit Ring. Rechts Region in Bodoni, Land in Versalien, ein Satz zur Station.
-- **Im Glas:** Rebsorte groß in Bodoni mit Erklärtext, rechts die Fakten als Liste aus Versalien-Bezeichner und Bodoni-Wert.
-- **Verkosten:** vier Spalten mit großer kursiver Messing-Ziffer, Titel und einem Satz.
-- **Zwischenstand:** erst ab dem ersten aufgelösten Wein. Zwei Spalten: Top 3 der Weine (Flasche, Name, Sternleiste) und Top 3 der Preisschätzer.
-
-Lobby: Namen als Chips; beigetreten in Creme gefüllt, noch nicht da gestrichelt. Im Leerlauf (4 s ohne Mausbewegung) verschwinden Mauszeiger und Vollbild-Knopf.
-
-### Bewegung
-- Fläche und Kopfzeile wechseln die Tönung über 1,4 s mit `--ease` (`cubic-bezier(.16, 1, .3, 1)`).
-- Zustände (Rand, Fläche, Farbe) 0,2–0,25 s; Druck 0,12 s.
-- Gestaffelte Auflösung (`data-step`, `playReveal`): Noten sofort, Aromen nach 1,4 s, Preis-Strahl mit Tipps nach 2,8 s, Trommelwirbel „Und der echte Preis ist …“ nach 4,6 s, Urteil und Preis-Marker nach 7 s, Sieger leuchtet nach 7,7 s. Abschnitte blenden über 0,8 s von 14px unten ein; der Marker fällt über 1,1 s von 40px oben.
-- Finale auf der Leinwand: Ranglistenzeilen vom letzten Platz aufwärts, danach die Auszeichnungen, je 2,4 s Abstand, ab 1,2 s; jedes Element blendet über 0,9 s von 18px unten ein. Läuft nur, solange das Finale jünger als die Gesamtdauer ist.
-- Die Staffel läuft nur, wenn die Auflösung höchstens 9 s alt ist; spätere Aufrufe und `prefers-reduced-motion` zeigen sofort das Endbild. Bei reduzierter Bewegung sind alle Übergänge abgeschaltet.
+### Kleintürchen
+34×40px in Listen (Programm, Reihenfolge): nachtblau mit gestrichelter Goldkante und Gloock-Ziffer; offen rot; aufgelöst weiß mit grauer Kante.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** jede weinbezogene Farbe aus `--tint` ableiten und die Tönung nur über `setTint()` setzen.
-- **Do** Messing nur für Wahl, Wert und Sieg verwenden.
-- **Do** Abschnitte mit Haarlinien und Abstand trennen, nicht mit Kästen.
-- **Do** Tippflächen mindestens 42px hoch halten (Knöpfe 52px, Sterne 44×46px).
-- **Do** Icons als Inline-SVG mit `currentColor` bauen.
-- **Do** auf der Leinwand alle Größen in `rem` angeben, damit `fitToScreen` greift.
-- **Do** neue Enthüllungen über `data-step` in die bestehende Staffel einhängen.
+- **Do** Nachtblau für alles Feierliche nehmen und immer mit dem Punkt-Sternenhimmel drucken.
+- **Do** Türchen als Mittel der Erzählung benutzen: verbergen, halb öffnen, ganz öffnen.
+- **Do** Ergebnisse gestaffelt aufbauen (0,8 s, Easing cubic-bezier(.16, 1, .3, 1)) und bei reduzierter Bewegung alles sofort zeigen.
+- **Do** die Weintönung nur für die Glasfüllung verwenden.
+- **Do** am Fernseher in rem bauen und die Seite an den Bildschirm anpassen statt zu scrollen.
 
 ### Don't:
-- **Don't** kleine Versalienzeilen (Eyebrows) über Überschriften setzen. Versalienzeilen stehen auf dem Etikett, als Status oder unter einem Titel.
-- **Don't** Emoji als Icons verwenden.
-- **Don't** farbige Glows, Leuchtschatten oder Neon einsetzen; Schatten sind schwarz.
-- **Don't** `backdrop-filter` oder Weichzeichner verwenden; klebende Leisten tragen die volle Weinfläche.
-- **Don't** Karten-Raster, Konfetti oder eine zweite Akzentfarbe einführen.
-- **Don't** Preis oder Geschmacksprofil vor der Auflösung zeigen.
+- **Don't** goldene Schrift auf Weiß oder Eisblau setzen.
+- **Don't** Rot als Dekor oder für Nebenaktionen verwenden; Nebenaktionen sind Ghost-Knöpfe oder Textlinks.
+- **Don't** in den dunklen Weinkeller oder die bunte Quiz-App kippen: kein Dunkelmodus, kein Konfetti, keine Regenbogenfarben.
+- **Don't** weiße Karten mit Rand versehen oder harte, versetzte Schatten verwenden.
+- **Don't** eine dritte Schrift einführen oder Gloock für Bedienelemente nutzen.

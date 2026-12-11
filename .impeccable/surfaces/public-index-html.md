@@ -9,20 +9,20 @@ related_targets: ["public/admin.html","public/leinwand.html"]
 
 Scope: public/index.html (Gast, Handy), public/admin.html (Gastgeberin, Handy), public/leinwand.html (TV, Querformat).
 Mode: Operate (Gast, Admin); Leinwand spielt dieselbe Welt im Raummaßstab.
-Audience/job: Freunde am Tisch, Glas in der Hand; bewerten in 30 s, raten Aromen und Preis, erleben die Auflösung gemeinsam. Die Gastgeberin steuert den Abend.
-Constraints: Preis und Geschmacksprofil bis zur Auflösung verborgen; Deutsch; wenig Licht; Flaschenbilder nur ~110×420 px.
-Memorable moment: der Preis-Strahl bei der Auflösung.
+Audience/job: Sechs Freunde am 11. Dezember in einem normal hellen Wohnzimmer, Glas in der Hand; bewerten in 30 s, raten Aromen und Preis, erleben die Auflösung gemeinsam. Ines moderiert vom Handy und bewertet mit.
+Constraints: Preis und Geschmacksprofil bis zur Auflösung verborgen; Deutsch; heller Raum; Flaschenbilder nur ~110×420 px. Fröhlich und gemütlich-winterlich, nicht kindisch bunt, nicht blass und brav.
+Memorable moment: der Preis-Strahl bei der Auflösung; das Türchen, das sich bei der Auflösung öffnet.
 
 ## Direction contract
 
-THESIS: Der Wein ist der Bildschirm. Jeder Wein färbt die Fläche in seiner Glasfarbe, seine Fakten stehen auf einem cremefarbenen Etikett. Abgelehnt wird die übliche dunkle Quiz-App mit Karten-Raster, Neon und Konfetti.
+THESIS: Sechs Weine, sechs Türchen. Der Abend ist ein Adventskalender: Jeder Wein steckt hinter einem nummerierten Türchen, die Auflösung öffnet es. Abgelehnt werden der dunkle, gediegene Weinkeller (vorher) und die bunte Quiz-App mit Konfetti.
 
-OWN-WORLD: Fläche tiefes Bordeaux (#2a0d16), je Wein zur Glasfarbe getönt (Weißwein Bernstein, Rotweine je eigener Rotton). Etikett in Creme #f3e9dd mit Tinte #2b1418 und doppelter Haarlinie als Rahmen. Messing #c9a45c für Sterne, gewählte Chips, Sieger und Preis-Marker. Bodoni Moda in gesperrten Versalien für Weinnamen und Jahrgangsziffern, Jost für alles Bedienbare. Standard-Controls: Knöpfe, Eingabefelder, Chips, Sterne als SVG.
+OWN-WORLD: Grund Eisblau #eef2f6, Karten aus weißem Karton (#fff, 16px Rundung). Der Kalender ist Nachtblau #1f3557 mit feinem Punktmuster wie gedruckte Sterne; Türchen mit gestrichelter Goldstanzung, Ziffern in Gloock gold #e8b04b. Rot #c8323b für Sterne, das aktuelle Türchen und den Hauptknopf. Gold nur auf Nachtblau oder als Fläche mit nachtblauer Schrift (Sieger, echter Preis). Text nachtblau, zweite Ebene #4f6585. Gloock für Ziffern, Weinnamen und Überschriften, Figtree für alles Bedienbare. Standard-Controls.
 
-STORY: Gast gibt Namen ein, sieht Flasche und Etikett des aktuellen Weins, tippt Sterne, Aromen und Preis und schickt ab. Danach wartet er mit Fortschritt „5 von 7“ und erlebt die Auflösung: Noten, Aromen-Profil, Preis-Strahl, Sieger. Die Gastgeberin steuert alles aus einer Liste. Die Leinwand zeigt Lobby mit QR, Wein, Fortschritt, Auflösung und Finale.
+STORY: Gast tippt seinen Namen an und sieht den Kalender mit sechs Türchen. Läuft ein Wein, steht sein Türchen halb offen, dahinter die Flasche; darunter die Weinkarte und der Bogen. Nach dem Abgeben wartet er mit Gläsern „4 von 6“. Bei der Auflösung schwingt das Türchen ganz auf, dann bauen sich Noten, Aromen und der Preis-Strahl auf. Ines steuert über die Leiste oben. Die Leinwand zeigt den Kalender groß.
 
-FIRST VIEWPORT: Gast, Wein läuft. Oben eine schmale Zeile mit „Wein 3 von 6“ links und dem Namen rechts. Darunter die Flasche links (~35 % Breite, ~300 px hoch) neben dem Etikett (Name in Versalien, Jahrgang groß, Region, Rebsorte, Ausbau-Fakten). Direkt darunter beginnt der Bewertungsbogen. Die Hauptaktion „Bewertung abgeben“ sitzt in einer festen Leiste am unteren Rand.
+FIRST VIEWPORT: Gast, Wein läuft. Oben eine Zeile „Türchen 2 von 6“ links, Name rechts. Darunter der nachtblaue Kalenderblock (~300px hoch): links das rote Türchen mit großer goldener 2, aufgeklappt, rechts dahinter die Flasche. Darunter die weiße Weinkarte (Name in Gloock, Herkunft, Rebsorte), danach der Bogen. „Bewertung abgeben“ als roter Knopf in der festen Leiste unten.
 
-FORM: Pinned world from the approved plan. Signature move: Preis-Strahl. Alle Tipps stehen als Namen auf einem Zahlenstrahl, der echte Preis fällt als Messing-Marker ein, und der nächste Name leuchtet auf. Zweite Konstante: Die Fläche nimmt die Glasfarbe des Weins an. seed: none (pinned) – „Abendstimmung: tiefes Bordeaux als Fläche, Creme als Karten- und Etikettenton (passt zum Hintergrund der Screenshots), Akzent in Messing/Gold. Weintitel in einer Serifen-Schrift, Text in einer gut lesbaren Grotesk. Die Weinkarte zeigt die Flasche groß, Land/Region als Etikettzeile, Ausbau und Speiseempfehlung als Fakten-Kacheln.“
+FORM: Adventskalender, Position 1 meiner geordneten Liste (IMPECCABLE’S PICK, vom Nutzer gewählt), seed:f63de58e9e8a364f. Signatur: das Türchen, das sich bei der Auflösung öffnet; der Preis-Strahl mit goldenem Stern als echtem Preis.
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance

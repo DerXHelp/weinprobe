@@ -146,7 +146,7 @@ const TYPES = {
 const ALIASES = { '/': '/index.html', '/admin': '/admin.html', '/tv': '/leinwand.html', '/leinwand': '/leinwand.html' };
 
 function serveStatic(req, res, pathname) {
-  const rel = ALIASES[pathname] || pathname;
+  const rel = ALIASES[pathname.toLowerCase()] || pathname;
   const file = path.normalize(path.join(PUBLIC, decodeURIComponent(rel)));
   if (!file.startsWith(PUBLIC + path.sep)) {
     res.writeHead(403).end();
@@ -246,6 +246,10 @@ const server = http.createServer(async (req, res) => {
     if (BASE_PATH && pathname.startsWith(BASE_PATH)) pathname = pathname.slice(BASE_PATH.length) || '/';
     if (pathname.startsWith('/api/')) {
       await handleApi(req, res, pathname.slice(5), url);
+    } else if ((req.method === 'GET' || req.method === 'HEAD') && pathname.length > 1 && pathname.endsWith('/')) {
+      // /leinwand/ → /leinwand: Unter einem Pfad mit Schrägstrich am Ende würden die relativen Pfade nicht passen.
+      // Führende Schrägstriche zusammenfassen, sonst würde //andere-seite.de/ zu einer fremden Adresse.
+      res.writeHead(301, { Location: BASE_PATH + '/' + pathname.replace(/^\/+|\/+$/g, '') + url.search }).end();
     } else if (req.method === 'GET' || req.method === 'HEAD') {
       serveStatic(req, res, pathname);
     } else {

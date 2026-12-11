@@ -1,6 +1,6 @@
 import {
-  $, $$, esc, euro, api, startPolling, setTint, label, bottle, glasses, ICON, STAR_ROWS, OVERALL_WORDS,
-  resultsBlock, layoutPriceLine, playReveal, finaleBlock,
+  $, $$, esc, euro, api, startPolling, setTint, label, glasses, ICON, STAR_ROWS, OVERALL_WORDS,
+  resultsBlock, layoutPriceLine, playReveal, finaleBlock, calendar, doorScene, doorTile, reducedMotion,
 } from './common.js';
 
 const KEY = 'wp_guest';
@@ -57,15 +57,13 @@ function render() {
 
 function renderTopbar() {
   const cur = view.current;
-  $('#where').textContent = view.finale ? 'Finale' : cur ? `Wein ${cur.pos} von ${cur.total}` : 'Weinprobe';
+  $('#where').textContent = view.finale ? 'Finale' : cur ? `Türchen ${cur.pos} von ${cur.total}` : 'Weinprobe';
   $('#who').textContent = view.me ? view.me.name : '';
   $('.topbar').classList.toggle('is-hidden', !view.me);
 }
 
 function lineup() {
-  return `<ul class="lineup" aria-label="Die Weine des Abends">${view.program
-    .map((p) => `<li style="--tint:${esc(p.tint)}"><img src="${esc(p.image)}" alt="${esc(p.name)}" width="118" height="420"></li>`)
-    .join('')}</ul>`;
+  return calendar(view.program);
 }
 
 function programList() {
@@ -73,7 +71,7 @@ function programList() {
     .map((p) => {
       const res = view.results[p.id];
       const state = p.status === 'open' ? 'läuft gerade' : p.status === 'revealed' ? 'aufgelöst' : 'kommt noch';
-      const head = `<span class="pg-pos">${p.pos}</span><img class="pg-bottle" src="${esc(p.image)}" alt="" width="24" height="86">
+      const head = `${doorTile(p.pos, p.status, 'pg-pos')}<img class="pg-bottle" src="${esc(p.image)}" alt="" width="24" height="86">
         <span class="pg-name">${esc(p.name)}${p.vintage ? ` <span class="pg-vintage">${p.vintage}</span>` : ''}</span><span class="pg-state is-${p.status}">${state}</span>`;
       if (res && (!view.current || view.current.wine.id !== p.id)) {
         return `<li><details><summary>${head}</summary>${resultsBlock(res, { meId: view.me?.id, compact: true })}</details></li>`;
@@ -138,13 +136,16 @@ async function moderate(b) {
   }
 }
 
-function wineHero(w, { compact = false } = {}) {
+function wineHero(w, { pos, state = 'open', compact = false } = {}) {
+  const caption =
+    state === 'open'
+      ? '<p class="scene-q">Was steckt dahinter?</p><p>Preis und Aromen verrät das Türchen bei der Auflösung.</p>'
+      : '<p class="scene-q">Aufgelöst</p><p>Jetzt seht ihr, was dahintersteckt.</p>';
   return `
-    <section class="hero${compact ? ' is-compact' : ''}" style="--tint:${esc(w.tint)}">
-      <div class="hero-bottle">${bottle(w)}</div>
+    <section class="hero${compact ? ' is-compact' : ''}">
+      ${doorScene(w, pos, { state, size: compact ? 'is-compact' : '', caption })}
       ${label(w)}
-    </section>
-    ${compact ? '' : `<p class="intro">${esc(w.intro)}</p>`}`;
+    </section>`;
 }
 
 function renderJoin() {
@@ -216,8 +217,15 @@ function starRow(key, labelText, hint, value) {
           .map((n) => `<label><input type="radio" name="${key}" value="${n}"${value === n ? ' checked' : ''}><span class="sr-only">${n} ${n === 1 ? 'Stern' : 'Sterne'}</span>${ICON.star()}</label>`)
           .join('')}
       </div>
-      ${key === 'overall' ? `<output class="overall-word" id="overall-word">${OVERALL_WORDS[value || 0] || 'Tippe die Sterne an'}</output>` : ''}
+      ${key === 'overall' ? `<output class="overall-word${value ? '' : ' is-empty'}" id="overall-word">${OVERALL_WORDS[value || 0] || 'Tippe die Sterne an'}</output>` : ''}
     </fieldset>`;
+}
+
+// Wort zum Gesamteindruck; ohne Sterne steht ein leiser Hinweis.
+function setOverallWord(n) {
+  const out = $('#overall-word');
+  out.textContent = OVERALL_WORDS[n] || 'Tippe die Sterne an';
+  out.classList.toggle('is-empty', !n);
 }
 
 const draftKey = (wineId) => `wp_draft_${wineId}`;
@@ -246,9 +254,9 @@ function renderForm() {
   const w = cur.wine;
   const d = readDraft(cur);
   app.innerHTML = `
-    ${wineHero(w)}
+    ${wineHero(w, { pos: cur.pos })}
     <form id="rate-form" class="rate" novalidate>
-      <h2 class="sec-title">Deine Bewertung</h2>
+      <h2 class="sec-title">Wie schmeckt er dir?</h2>
       ${STAR_ROWS.map((r) => starRow(r.key, r.label, r.hint, d[r.key])).join('')}
       ${starRow('overall', 'Gesamteindruck', '', d.overall)}
       <fieldset class="aromas">
@@ -263,7 +271,7 @@ function renderForm() {
           ? `<p class="host-note">Du kennst die Preise, deshalb schätzt du nicht mit. Deine Sterne und Aromen zählen wie bei allen anderen.</p>`
           : `<div class="field price-field">
               <label for="price">Was kostet die Flasche?</label>
-              <div class="price-input"><input id="price" name="price" inputmode="decimal" autocomplete="off" placeholder="0,00" value="${esc(d.price || '')}" enterkeyhint="done"><span aria-hidden="true">€</span></div>
+              <div class="price-input"><input id="price" name="price" inputmode="decimal" autocomplete="off" placeholder="dein Tipp in Euro" value="${esc(d.price || '')}" enterkeyhint="done"><span aria-hidden="true">€</span></div>
             </div>`
       }
       <div class="field">
@@ -278,6 +286,7 @@ function renderForm() {
         <button class="btn primary" type="submit" form="rate-form">${cur.myRating ? 'Änderung speichern' : 'Bewertung abgeben'}</button>
       </div>
     </div>
+    <p class="intro">${esc(w.intro)}</p>
     ${programList()}${footer()}`;
   bindForm(cur);
   bindFooter();
@@ -295,14 +304,14 @@ function bindForm(cur) {
       const next = Number(stars.dataset.value) === n && stars.dataset.key !== 'overall' ? 0 : n;
       stars.dataset.value = String(next);
       for (const i of $$('input', stars)) i.checked = Number(i.value) === next;
-      if (stars.dataset.key === 'overall') $('#overall-word').textContent = OVERALL_WORDS[next] || 'Tippe die Sterne an';
+      if (stars.dataset.key === 'overall') setOverallWord(next);
       save();
     });
     stars.addEventListener('change', (e) => {
       // Tastatur: Pfeiltasten wechseln die Auswahl
       const n = Number(e.target.value);
       stars.dataset.value = String(n);
-      if (stars.dataset.key === 'overall') $('#overall-word').textContent = OVERALL_WORDS[n];
+      if (stars.dataset.key === 'overall') setOverallWord(n);
       save();
     });
   }
@@ -351,7 +360,7 @@ function renderDone() {
   const w = cur.wine;
   const r = cur.myRating;
   app.innerHTML = `
-    ${wineHero(w, { compact: true })}
+    ${wineHero(w, { pos: cur.pos, compact: true })}
     <section class="done">
       <h2 class="sec-title">Danke, ist abgegeben</h2>
       <div class="progress" id="progress">${glasses(cur.votes, cur.expected)}</div>
@@ -376,11 +385,14 @@ function renderRevealed() {
   const cur = view.current;
   const res = view.results[cur.wine.id];
   app.innerHTML = `
-    ${wineHero(res.wine, { compact: true })}
+    ${wineHero(res.wine, { pos: cur.pos, state: 'revealed', compact: true })}
     <div id="reveal">${resultsBlock(res, { meId: view.me.id })}</div>
     <p class="next-hint">Gleich wird der nächste Wein eingeschenkt.</p>
     ${programList()}${footer()}`;
   layoutPriceLine(app);
+  // Das Türchen schwingt nur direkt nach der Auflösung auf, nicht bei jedem Neuladen.
+  const age = Date.now() + (view.clockOffset || 0) - (cur.revealedAt || 0);
+  if (!reducedMotion() && cur.revealedAt && age < 4000) $('.scene', app)?.classList.add('is-swinging');
   playReveal($('#reveal'), cur.revealedAt, view.clockOffset);
   bindFooter();
 }
@@ -391,6 +403,7 @@ function renderFinale() {
     <section class="finale-head">
       <h1 class="title">Finale</h1>
       <p class="lead">${view.program.filter((p) => p.status === 'revealed').length} Weine, eure Noten und wer am besten geschätzt hat.</p>
+      ${calendar(view.program)}
     </section>
     ${finaleBlock(view.finale, { meId: view.me.id, wines })}
     ${programList()}${footer()}`;

@@ -1,343 +1,375 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T09:38:47.343Z",
+  "generatedAt": "2026-12-11T12:40:58.100Z",
   "title": "Design System: Weinprobe",
   "extensions": {
     "colorMeta": {
-      "tint-default": {
+      "red": {
         "role": "primary",
-        "displayName": "Standard-Tönung (Bordeaux)",
+        "displayName": "Türchenrot",
         "tonalRamp": [
-          "#220004",
-          "#490b1a",
-          "#732635",
-          "#a04352",
-          "#c66975",
-          "#e7929c",
-          "#ffbac1",
-          "#ffdae1"
-        ],
-        "perWineTints": {
-          "weisswein": "#d9b45a",
-          "rot-1": "#8e1b3a",
-          "rot-2": "#6d1730",
-          "rot-3": "#9c2437",
-          "rot-4": "#7a2a24",
-          "rot-5": "#4a1426"
-        }
+          "#150606",
+          "#470c10",
+          "#7e0618",
+          "#b3182a",
+          "#db464b",
+          "#f47c79",
+          "#fdb3af",
+          "#fee9e7"
+        ]
       },
-      "base": {
-        "role": "neutral",
-        "displayName": "Tiefgrund",
+      "red-hi": {
+        "role": "primary",
+        "displayName": "Tiefes Türchenrot",
         "tonalRamp": [
-          "#140709",
-          "#342024",
-          "#563d42",
-          "#7a5d62",
-          "#9e8085",
-          "#c2a5aa",
-          "#e4c9ce",
-          "#ffe8eb"
+          "#140706",
+          "#441012",
+          "#7a141d",
+          "#ad2730",
+          "#d54e50",
+          "#ee807d",
+          "#f9b5b1",
+          "#fee9e7"
+        ]
+      },
+      "night": {
+        "role": "secondary",
+        "displayName": "Nachtblau",
+        "tonalRamp": [
+          "#090b0f",
+          "#1c2534",
+          "#31435e",
+          "#4a6287",
+          "#6a84ab",
+          "#91a6c7",
+          "#bdcade",
+          "#eaeff5"
+        ]
+      },
+      "night-2": {
+        "role": "secondary",
+        "displayName": "Türchenblau",
+        "tonalRamp": [
+          "#080b10",
+          "#1a2538",
+          "#2d4265",
+          "#456190",
+          "#6583b4",
+          "#8da6ce",
+          "#bbcae3",
+          "#eaeff7"
+        ]
+      },
+      "niche": {
+        "role": "secondary",
+        "displayName": "Nische",
+        "tonalRamp": [
+          "#090b0f",
+          "#1e2531",
+          "#354358",
+          "#4f627f",
+          "#7083a2",
+          "#96a6c0",
+          "#c0cada",
+          "#ebeff4"
+        ]
+      },
+      "gold": {
+        "role": "tertiary",
+        "displayName": "Stanzgold",
+        "tonalRamp": [
+          "#100a03",
+          "#332100",
+          "#583c01",
+          "#7f5903",
+          "#aa7804",
+          "#c89d53",
+          "#dfc59c",
+          "#f6ede0"
+        ]
+      },
+      "gold-hi": {
+        "role": "tertiary",
+        "displayName": "Kerzengold",
+        "tonalRamp": [
+          "#0f0b04",
+          "#312200",
+          "#553e02",
+          "#7b5c03",
+          "#a47b02",
+          "#c2a059",
+          "#dbc79e",
+          "#f4eee1"
         ]
       },
       "ground": {
         "role": "neutral",
-        "displayName": "Weinfläche",
+        "displayName": "Eisblau",
         "tonalRamp": [
-          "#170509",
-          "#391d23",
-          "#5d3940",
-          "#835961",
-          "#a87b83",
-          "#caa2a9",
-          "#ebc6cc",
-          "#ffe5ea"
-        ],
-        "canonical": "color-mix(in oklab, var(--tint) 24%, var(--base))"
+          "#0b0b0c",
+          "#242527",
+          "#404245",
+          "#5e6265",
+          "#7f8386",
+          "#a2a5a8",
+          "#c7c9cb",
+          "#eeeeef"
+        ]
       },
-      "raised": {
+      "card": {
         "role": "neutral",
-        "displayName": "Angehobene Fläche",
+        "displayName": "Karton",
         "tonalRamp": [
-          "#170509",
-          "#381d23",
-          "#5c3a40",
-          "#825961",
-          "#a77c84",
-          "#caa2a9",
-          "#eac6cc",
-          "#ffe5ea"
-        ],
-        "canonical": "color-mix(in oklab, var(--cream) 5%, var(--ground))"
-      },
-      "cream": {
-        "role": "neutral",
-        "displayName": "Creme",
-        "tonalRamp": [
-          "#0f0a05",
-          "#2c251d",
-          "#4c443a",
-          "#6d655a",
-          "#91887d",
-          "#b6aca1",
-          "#d8cfc5",
-          "#f5ede3"
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
         ]
       },
       "ink": {
         "role": "neutral",
-        "displayName": "Tinte",
+        "displayName": "Schrift (Nachtblau)",
         "tonalRamp": [
-          "#150709",
-          "#342023",
-          "#573d41",
-          "#7a5d61",
-          "#9f8084",
-          "#c3a5a9",
-          "#e4c9cd",
-          "#ffe8ea"
+          "#090b0f",
+          "#1c2534",
+          "#31435e",
+          "#4a6287",
+          "#6a84ab",
+          "#91a6c7",
+          "#bdcade",
+          "#eaeff5"
         ]
       },
       "ink-2": {
         "role": "neutral",
-        "displayName": "Blasse Tinte",
+        "displayName": "Zweite Ebene",
         "tonalRamp": [
-          "#160604",
-          "#371f1b",
-          "#5a3c37",
-          "#7f5c56",
-          "#a47f78",
-          "#c7a59e",
-          "#e8c9c3",
-          "#ffe7e2"
+          "#090b0f",
+          "#1d2632",
+          "#32435b",
+          "#4c6282",
+          "#6d84a5",
+          "#93a6c2",
+          "#becadb",
+          "#ebeff4"
         ]
       },
-      "brass": {
-        "role": "primary",
-        "displayName": "Messing",
-        "tonalRamp": [
-          "#170700",
-          "#382100",
-          "#5c3f00",
-          "#82600c",
-          "#a6833e",
-          "#c8a96f",
-          "#e8cd9b",
-          "#ffebc0"
-        ]
-      },
-      "brass-hi": {
-        "role": "primary",
-        "displayName": "Helles Messing",
-        "tonalRamp": [
-          "#150800",
-          "#352300",
-          "#584100",
-          "#7d6219",
-          "#a08644",
-          "#c3ab74",
-          "#e4cf9f",
-          "#ffedc3"
-        ]
-      },
-      "text-2": {
+      "ink-3": {
         "role": "neutral",
-        "displayName": "Gedämpfter Text",
+        "displayName": "Dritte Ebene",
         "tonalRamp": [
-          "#150705",
-          "#34211d",
-          "#573e3a",
-          "#7a5f59",
-          "#9e817c",
-          "#c3a7a1",
-          "#e4cac5",
-          "#ffe9e4"
-        ],
-        "canonical": "color-mix(in oklab, var(--cream) 74%, var(--tint))"
+          "#0a0b0e",
+          "#1f252f",
+          "#374354",
+          "#526279",
+          "#73849c",
+          "#98a6ba",
+          "#c1cad6",
+          "#eceff3"
+        ]
+      },
+      "placeholder": {
+        "role": "neutral",
+        "displayName": "Platzhalter",
+        "tonalRamp": [
+          "#090b0f",
+          "#1e2533",
+          "#34425c",
+          "#4f6184",
+          "#6f83a7",
+          "#95a6c4",
+          "#bfcadc",
+          "#ebeff5"
+        ]
       },
       "line": {
         "role": "neutral",
-        "displayName": "Haarlinie",
+        "displayName": "Linie",
         "tonalRamp": [
-          "#0f0a05",
-          "#2c251d",
-          "#4c443a",
-          "#6d655a",
-          "#91887d",
-          "#b6aca1",
-          "#d8cfc5",
-          "#f5ede3"
-        ],
-        "canonical": "color-mix(in oklab, var(--cream) 17%, transparent)"
-      },
-      "line-strong": {
-        "role": "neutral",
-        "displayName": "Kräftige Linie",
-        "tonalRamp": [
-          "#0f0a05",
-          "#2c251d",
-          "#4c443a",
-          "#6d655a",
-          "#91887d",
-          "#b6aca1",
-          "#d8cfc5",
-          "#f5ede3"
-        ],
-        "canonical": "color-mix(in oklab, var(--cream) 38%, transparent)"
-      },
-      "wine": {
-        "role": "neutral",
-        "displayName": "Glasfüllung",
-        "tonalRamp": [
-          "#1f0006",
-          "#45111f",
-          "#6e2c3b",
-          "#99495a",
-          "#be6d7d",
-          "#e096a3",
-          "#febdc7",
-          "#ffdde6"
-        ],
-        "canonical": "color-mix(in oklab, var(--tint), #fff 14%)"
-      },
-      "danger": {
-        "role": "error",
-        "displayName": "Fehler",
-        "tonalRamp": [
-          "#200000",
-          "#46130c",
-          "#6f2e25",
-          "#9a4c3f",
-          "#bf7063",
-          "#e1998c",
-          "#ffbfb3",
-          "#ffdfd4"
+          "#0b0b0c",
+          "#232528",
+          "#3e4247",
+          "#5d6268",
+          "#7d838a",
+          "#a1a5ab",
+          "#c7c9cd",
+          "#eeeef0"
         ]
       },
-      "ok": {
-        "role": "success",
-        "displayName": "Erledigt",
+      "line-2": {
+        "role": "neutral",
+        "displayName": "Feste Linie",
         "tonalRamp": [
-          "#040f00",
-          "#1c2c05",
-          "#374d1d",
-          "#567038",
-          "#79945c",
-          "#9fb887",
-          "#c4daaf",
-          "#e3f6d1"
+          "#0a0b0c",
+          "#22252a",
+          "#3c434b",
+          "#59626d",
+          "#7a838f",
+          "#9ea6b0",
+          "#c5cad0",
+          "#edeef0"
         ]
+      },
+      "on-night-2": {
+        "role": "neutral",
+        "displayName": "Auf Nacht, zweite Ebene",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#21252c",
+          "#3a434f",
+          "#576273",
+          "#778395",
+          "#9ca6b5",
+          "#c4cad3",
+          "#edeff2"
+        ]
+      },
+      "on-night-3": {
+        "role": "neutral",
+        "displayName": "Auf Nacht, dritte Ebene",
+        "tonalRamp": [
+          "#090b0e",
+          "#1e2531",
+          "#354358",
+          "#50627e",
+          "#7083a1",
+          "#96a6bf",
+          "#c0cad9",
+          "#ebeff4"
+        ]
+      },
+      "line-night": {
+        "role": "neutral",
+        "displayName": "Nachtlinie",
+        "canonical": "rgb(255 255 255 / 0.16)"
       }
     },
     "typographyMeta": {
       "display": {
         "displayName": "Display",
-        "purpose": "Seitentitel bei Beitritt, Lobby, Login, Finale; Versalien."
+        "purpose": "Seitentitel (Beitritt, Lobby, Finale); am Fernseher 6rem."
+      },
+      "door-numeral": {
+        "displayName": "Türchenziffer",
+        "purpose": "Ziffern auf Türchen, immer gold; 150px groß, 46px im Kalender, 21px im Kleintürchen."
+      },
+      "price": {
+        "displayName": "Preis",
+        "purpose": "Preiseingabe und echter Preis, Tabellenziffern."
       },
       "wine-name": {
         "displayName": "Weinname",
-        "purpose": "Name auf dem Etikett und in der TV-Auflösung; Versalien."
-      },
-      "vintage": {
-        "displayName": "Jahrgang",
-        "purpose": "Kursive Jahrgangsziffer auf dem Etikett, in Tönung gefärbt."
-      },
-      "numeral": {
-        "displayName": "Ziffer",
-        "purpose": "Preis-Eingabe, echter Preis, Ränge."
+        "purpose": "Weinkarte; Jahrgang in zweiter Ebene im selben Schnitt."
       },
       "headline": {
         "displayName": "Headline",
-        "purpose": "Abschnittstitel."
-      },
-      "title": {
-        "displayName": "Title",
-        "purpose": "Feld- und Ergebnisüberschriften."
+        "purpose": "Abschnittsüberschriften in Karten."
       },
       "lead": {
         "displayName": "Lead",
-        "purpose": "Einleitungen in Lobby und Login."
+        "purpose": "Einleitender Satz unter Titeln, max. ~34ch."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Fließtext und Bedienung."
+        "purpose": "Fließtext; Intro-Absätze max. 62ch."
       },
-      "button": {
-        "displayName": "Button",
-        "purpose": "Knopfbeschriftung."
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Herkunft, Hinweise, Listenwerte."
       },
-      "label-caps": {
-        "displayName": "Versalienzeile",
-        "purpose": "Etikett-Herkunft und -Bezeichner, Status, Spaltenköpfe; 11–13px, .12–.16em. Nie über einer Überschrift."
+      "label": {
+        "displayName": "Label",
+        "purpose": "Fakten-Beschriftungen, Volumen, Metadaten."
       }
     },
+    "textures": [
+      {
+        "name": "sky",
+        "value": "radial-gradient(circle, rgb(255 255 255 / .13) 1.2px, transparent 1.7px) 0 0 / 22px 22px",
+        "purpose": "Punkt-Sternenhimmel; liegt auf jeder nachtblauen Fläche."
+      },
+      {
+        "name": "glow",
+        "value": "radial-gradient(120% 65% at 50% 100%, rgb(245 201 106 / .24), transparent 72%)",
+        "purpose": "Warmer Lichtschein unten in offenen Nischen."
+      },
+      {
+        "name": "star-shape",
+        "value": "polygon(50% 0%, 61.8% 35.4%, 98% 35.4%, 68.6% 57.2%, 79.4% 91%, 50% 70%, 20.6% 91%, 31.4% 57.2%, 2% 35.4%, 38.2% 35.4%)",
+        "purpose": "clip-path für Chip-Marke und den goldenen Preisstern."
+      }
+    ],
     "shadows": [
       {
-        "name": "label",
-        "value": "0 14px 34px -10px rgb(0 0 0 / .55), 0 2px 6px rgb(0 0 0 / .25)",
-        "purpose": "Nur das Etikett."
+        "name": "karton",
+        "value": "0 1px 2px rgb(31 53 87 / .06), 0 10px 24px -14px rgb(31 53 87 / .22)",
+        "purpose": "Alle weißen Karten."
       },
       {
-        "name": "bottle",
-        "value": "drop-shadow(0 18px 18px rgb(0 0 0 / .5))",
-        "purpose": "Flaschenbilder (filter), dazu radialer Bodenschatten."
+        "name": "nacht",
+        "value": "0 12px 28px -14px rgb(19 35 60 / .55)",
+        "purpose": "Kalender, Nacht-Karten, Moderationsleiste, Fernsehleiste."
       },
       {
-        "name": "floating",
-        "value": "0 10px 30px rgb(0 0 0 / .4)",
+        "name": "nische",
+        "value": "inset 0 5px 12px rgb(0 0 0 / .5)",
+        "purpose": "Innenraum hinter Türchen."
+      },
+      {
+        "name": "roter-knopf",
+        "value": "0 6px 14px -8px rgb(173 39 48 / .8)",
+        "purpose": "Hauptknopf; bereit: 0 10px 22px -8px rgb(173 39 48 / .95)."
+      },
+      {
+        "name": "toast",
+        "value": "0 12px 30px -10px rgb(19 35 60 / .6)",
         "purpose": "Statusmeldung unten."
-      },
-      {
-        "name": "ready",
-        "value": "0 8px 20px -8px rgb(0 0 0 / .6)",
-        "purpose": "Hauptknopf, wenn die Bewertung vollständig ist."
-      },
-      {
-        "name": "price-pin",
-        "value": "0 3px 8px rgb(0 0 0 / .4)",
-        "purpose": "Messingraute des echten Preises."
       }
     ],
     "motion": [
       {
         "name": "ease",
         "value": "cubic-bezier(.16, 1, .3, 1)",
-        "purpose": "Einzige Kurve für alle Übergänge."
-      },
-      {
-        "name": "tint-change",
-        "value": "1.4s",
-        "purpose": "Fläche und Kopfzeile wechseln die Tönung."
+        "purpose": "Einziges Easing für alle Übergänge."
       },
       {
         "name": "state",
-        "value": "0.2s–0.25s",
-        "purpose": "Rand, Fläche, Farbe von Knöpfen, Chips, Feldern."
+        "value": ".2s",
+        "purpose": "Hover, Fokus, Chip- und Feldzustände."
       },
       {
-        "name": "press",
-        "value": "0.12s",
-        "purpose": "Knopf 1px nach unten, Stern auf .88."
+        "name": "door-swing",
+        "value": "1.6s, Verzögerung .35s, rotateY(-46deg) → (-74deg)",
+        "purpose": "Großes Türchen schwingt bei der Auflösung auf."
       },
       {
-        "name": "reveal-steps",
-        "value": "1: 0ms, 2: 1400ms, 3: 2800ms, 4: 4600ms, 5: 7000ms, Sieger: 7700ms",
-        "purpose": "Gestaffelte Auflösung über data-step und playReveal; nur bis 9 s nach der Auflösung."
+        "name": "cal-door",
+        "value": "1.2s",
+        "purpose": "Kalendertürchen öffnet sich (rotateY(-62deg))."
       },
       {
-        "name": "reveal-enter",
-        "value": "opacity + translateY(14px), 0.8s",
-        "purpose": "Einblenden je Abschnitt."
+        "name": "stagger",
+        "value": ".8s opacity + translateY(14px)",
+        "purpose": "Gestaffelter Aufbau der Ergebnisse; Finale .9s."
       },
       {
-        "name": "price-pin-drop",
-        "value": "translateY(-40px) 1.1s, opacity 0.6s",
-        "purpose": "Echter Preis fällt auf den Strahl."
+        "name": "price-star",
+        "value": "1.2s, von translateY(-48px) scale(.6)",
+        "purpose": "Der echte Preis fällt als goldener Stern herein."
+      },
+      {
+        "name": "tv-slide",
+        "value": ".9s Überblendung, .25s Versatz",
+        "purpose": "Seitenwechsel am Fernseher."
       },
       {
         "name": "reduced-motion",
-        "value": "transition: none; animation: none",
-        "purpose": "Bei prefers-reduced-motion keine Übergänge, Auflösung sofort als Endbild."
+        "value": "none",
+        "purpose": "prefers-reduced-motion schaltet alle Übergänge und Animationen ab."
       }
     ],
     "breakpoints": [
@@ -346,12 +378,12 @@
         "value": "520px"
       },
       {
-        "name": "admin-order",
+        "name": "order-row",
         "value": "560px"
       },
       {
         "name": "tv",
-        "value": "1920x1080, rem-skaliert durch fitToScreen (10px bis 16px Lobby, bis 20.8px sonst)"
+        "value": "1920x1080, rem-basiert, Grundschrift 10–20.8px per Binärsuche"
       }
     ]
   },
@@ -360,125 +392,116 @@
       "name": "Hauptknopf",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "Eine Hauptaktion je Ansicht, z. B. „Bewertung abgeben“ in der Aktionsleiste.",
+      "description": "Die eine nächste Aktion, z. B. „Bewertung abgeben\" in der Aktionsleiste.",
       "html": "<button class=\"ds-btn-primary\">Bewertung abgeben</button>",
-      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border:1px solid transparent;border-radius:12px;background:var(--brass,#c9a45c);color:var(--ink,#2b1418);font:600 16px/1.1 Jost,Futura,'Avenir Next',system-ui,sans-serif;letter-spacing:.02em;cursor:pointer;transition:background-color .25s cubic-bezier(.16,1,.3,1),transform .12s cubic-bezier(.16,1,.3,1)}.ds-btn-primary:hover{background:var(--brass-hi,#e3c681)}.ds-btn-primary:active{transform:translateY(1px)}.ds-btn-primary:focus-visible{outline:2px solid var(--brass-hi,#e3c681);outline-offset:3px}"
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 22px; border: 1.5px solid transparent; border-radius: 14px; background: var(--red, #c8323b); color: #fff; font: 800 17px/1.1 var(--sans, Figtree, system-ui, sans-serif); box-shadow: 0 6px 14px -8px rgb(173 39 48 / .8); cursor: pointer; transition: background-color .2s cubic-bezier(.16,1,.3,1), transform .12s cubic-bezier(.16,1,.3,1); } .ds-btn-primary:hover { background: var(--red-hi, #ad2730); } .ds-btn-primary:active { transform: translateY(1px); } .ds-btn-primary:focus-visible { outline: 3px solid #1f3557; outline-offset: 3px; }"
     },
     {
       "name": "Ghost-Knopf",
       "kind": "button",
       "refersTo": "button-ghost",
-      "description": "Nebenaktionen neben dem Hauptknopf und in der Steuerung.",
-      "html": "<button class=\"ds-btn-ghost\">Ändern</button>",
-      "css": ".ds-btn-ghost{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border:1px solid rgb(243 233 221 / .38);border-radius:12px;background:transparent;color:var(--cream,#f3e9dd);font:600 16px/1.1 Jost,Futura,'Avenir Next',system-ui,sans-serif;letter-spacing:.02em;cursor:pointer;transition:border-color .25s cubic-bezier(.16,1,.3,1)}.ds-btn-ghost:hover{border-color:var(--brass,#c9a45c)}.ds-btn-ghost:focus-visible{outline:2px solid var(--brass-hi,#e3c681);outline-offset:3px}"
-    },
-    {
-      "name": "Aromen-Chip",
-      "kind": "chip",
-      "refersTo": "chip-aroma",
-      "description": "Mehrfachauswahl beim Aromen-Ratespiel; gewählt in Messing.",
-      "html": "<div style=\"display:flex;gap:8px\"><label class=\"ds-chip\"><input type=\"checkbox\"><span>Fruchtig</span></label><label class=\"ds-chip\"><input type=\"checkbox\" checked><span>Würzig</span></label></div>",
-      "css": ".ds-chip{position:relative;cursor:pointer;font-family:Jost,Futura,'Avenir Next',system-ui,sans-serif;color:var(--cream,#f3e9dd)}.ds-chip input{position:absolute;opacity:0;pointer-events:none}.ds-chip span{display:inline-flex;align-items:center;min-height:42px;padding:0 17px;border:1px solid rgb(243 233 221 / .38);border-radius:999px;font-weight:500;font-size:15.5px;transition:background-color .2s cubic-bezier(.16,1,.3,1),border-color .2s cubic-bezier(.16,1,.3,1),color .2s cubic-bezier(.16,1,.3,1)}.ds-chip:hover span{border-color:var(--brass,#c9a45c)}.ds-chip input:checked+span{background:var(--brass,#c9a45c);border-color:var(--brass,#c9a45c);color:var(--ink,#2b1418)}.ds-chip input:focus-visible+span{outline:2px solid var(--brass-hi,#e3c681);outline-offset:2px}"
+      "description": "Nebenaktion auf Weiß oder Eisblau.",
+      "html": "<button class=\"ds-btn-ghost\">Zurück</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 22px; border: 1.5px solid #cfd9e6; border-radius: 14px; background: #fff; color: #1f3557; font: 800 17px/1.1 var(--sans, Figtree, system-ui, sans-serif); cursor: pointer; transition: border-color .2s cubic-bezier(.16,1,.3,1); } .ds-btn-ghost:hover { border-color: #1f3557; } .ds-btn-ghost:focus-visible { outline: 3px solid #1f3557; outline-offset: 3px; }"
     },
     {
       "name": "Textfeld",
       "kind": "input",
       "refersTo": "input-text",
-      "description": "Name beim Beitritt, Login, Notiz.",
+      "description": "Name, Notiz, Passwort.",
       "html": "<input class=\"ds-input\" placeholder=\"Dein Name\">",
-      "css": ".ds-input{width:100%;background:rgb(243 233 221 / .07);border:1px solid rgb(243 233 221 / .38);border-radius:12px;color:var(--cream,#f3e9dd);font:400 19px/1.3 Jost,Futura,'Avenir Next',system-ui,sans-serif;padding:14px 16px;transition:border-color .2s cubic-bezier(.16,1,.3,1),background-color .2s cubic-bezier(.16,1,.3,1)}.ds-input::placeholder{color:rgb(243 233 221 / .42)}.ds-input:focus{outline:none;border-color:var(--brass,#c9a45c);background:rgb(243 233 221 / .1)}"
+      "css": ".ds-input { width: 100%; background: #fff; border: 1.5px solid #cfd9e6; border-radius: 12px; color: #1f3557; font: 400 18px/1.3 var(--sans, Figtree, system-ui, sans-serif); padding: 14px 16px; transition: border-color .2s, box-shadow .2s; } .ds-input::placeholder { color: #5d7093; } .ds-input:focus { outline: none; border-color: #1f3557; box-shadow: inset 0 0 0 1px #1f3557; }"
     },
     {
-      "name": "Preis-Eingabe",
-      "kind": "input",
-      "refersTo": "price-input",
-      "description": "Preis-Tipp als große Bodoni-Ziffer auf einer Unterlinie.",
-      "html": "<label class=\"ds-price\"><input inputmode=\"decimal\" value=\"24,90\"><span>€</span></label>",
-      "css": ".ds-price{display:flex;align-items:baseline;gap:8px;border-bottom:2px solid rgb(243 233 221 / .38);transition:border-color .2s cubic-bezier(.16,1,.3,1)}.ds-price:focus-within{border-color:var(--brass,#c9a45c)}.ds-price input{width:100%;border:0;background:transparent;padding:4px 0;font:500 44px/1.1 'Bodoni Moda','Bodoni 72',Didot,Georgia,serif;color:var(--cream,#f3e9dd);font-variant-numeric:lining-nums tabular-nums;outline:none}.ds-price span{font:400 32px 'Bodoni Moda','Bodoni 72',Didot,Georgia,serif;color:#d5b6b0}"
+      "name": "Aromen-Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Mehrfachauswahl; gewählt nachtblau mit goldenem Stern.",
+      "html": "<label class=\"ds-chip\"><input type=\"checkbox\" checked><span>Fruchtig</span></label> <label class=\"ds-chip\"><input type=\"checkbox\"><span>Würzig</span></label>",
+      "css": ".ds-chip { position: relative; cursor: pointer; } .ds-chip input { position: absolute; opacity: 0; } .ds-chip span { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; padding: 0 16px; border: 1.5px solid #cfd9e6; border-radius: 999px; background: #fff; color: #1f3557; font: 600 15.5px var(--sans, Figtree, system-ui, sans-serif); transition: background-color .2s, color .2s, border-color .2s; } .ds-chip:hover span { border-color: #1f3557; } .ds-chip input:checked + span { background: #1f3557; border-color: #1f3557; color: #fff; padding-left: 12px; } .ds-chip input:checked + span::before { content: \"\"; width: 12px; height: 12px; background: #e8b04b; clip-path: polygon(50% 0%, 61.8% 35.4%, 98% 35.4%, 68.6% 57.2%, 79.4% 91%, 50% 70%, 20.6% 91%, 31.4% 57.2%, 2% 35.4%, 38.2% 35.4%); } .ds-chip input:focus-visible + span { outline: 3px solid #1f3557; outline-offset: 2px; }"
     },
     {
-      "name": "Etikett",
+      "name": "Weinkarte",
       "kind": "card",
-      "refersTo": "label-card",
-      "description": "Signatur: Creme-Etikett mit doppelter Haarlinie, trägt die Fakten des Weins.",
-      "html": "<div class=\"ds-label\"><div class=\"ds-label-frame\"><h2 class=\"ds-label-name\">Terra Hispania Gran Reserva</h2><div class=\"ds-label-vintage\">2019</div><p class=\"ds-label-origin\">D.O.Ca. Rioja<br>Spanien</p></div></div>",
-      "css": ".ds-label{background:var(--cream,#f3e9dd);color:var(--ink,#2b1418);padding:5px;border-radius:3px;box-shadow:0 14px 34px -10px rgb(0 0 0 / .55),0 2px 6px rgb(0 0 0 / .25);max-width:260px}.ds-label-frame{border:1px solid color-mix(in oklab,#2b1418 55%,transparent);box-shadow:inset 0 0 0 3px #f3e9dd,inset 0 0 0 4px color-mix(in oklab,#2b1418 30%,transparent);padding:20px 14px 14px;text-align:center}.ds-label-name{margin:0;font:500 22px/1.14 'Bodoni Moda','Bodoni 72',Didot,Georgia,serif;text-transform:uppercase;letter-spacing:.085em}.ds-label-vintage{font:italic 500 38px/1 'Bodoni Moda','Bodoni 72',Didot,Georgia,serif;color:color-mix(in oklab,var(--tint,#7a1f33) 72%,#2b1418);margin-top:8px}.ds-label-origin{margin:12px 0 0;font:500 12.5px/1.4 Jost,Futura,'Avenir Next',system-ui,sans-serif;text-transform:uppercase;letter-spacing:.14em;color:#694842}"
+      "refersTo": "card",
+      "description": "Weiße Karte mit Weinname in Gloock, Herkunft und Fakten.",
+      "html": "<article class=\"ds-card\"><h2 class=\"ds-card-name\">S. Sebastião Reserva <span>2023</span></h2><p class=\"ds-card-origin\">Vinho Regional Lisboa · Portugal</p></article>",
+      "css": ".ds-card { padding: 18px 18px 20px; border-radius: 16px; background: #fff; color: #1f3557; box-shadow: 0 1px 2px rgb(31 53 87 / .06), 0 10px 24px -14px rgb(31 53 87 / .22); } .ds-card-name { margin: 0; font: 400 28px/1.1 Gloock, Georgia, serif; } .ds-card-name span { color: #4f6585; } .ds-card-origin { margin: 6px 0 0; font: 500 15.5px/1.45 var(--sans, Figtree, system-ui, sans-serif); color: #4f6585; }"
     },
     {
-      "name": "Sternzeile",
-      "kind": "custom",
-      "refersTo": null,
-      "description": "Eine Bewertungskategorie mit fünf SVG-Sternen; gewählt in Messing.",
-      "html": "<div class=\"ds-stars-row\"><span class=\"ds-stars-label\">Nase<small>Duft im Glas</small></span><span class=\"ds-stars\"><svg viewBox=\"0 0 24 24\" class=\"ds-star is-on\"><path d=\"M12 2.8l2.75 5.9 6.45.75-4.78 4.4 1.3 6.37L12 17.02 6.28 20.22l1.3-6.37L2.8 9.45l6.45-.75z\"/></svg><svg viewBox=\"0 0 24 24\" class=\"ds-star is-on\"><path d=\"M12 2.8l2.75 5.9 6.45.75-4.78 4.4 1.3 6.37L12 17.02 6.28 20.22l1.3-6.37L2.8 9.45l6.45-.75z\"/></svg><svg viewBox=\"0 0 24 24\" class=\"ds-star is-on\"><path d=\"M12 2.8l2.75 5.9 6.45.75-4.78 4.4 1.3 6.37L12 17.02 6.28 20.22l1.3-6.37L2.8 9.45l6.45-.75z\"/></svg><svg viewBox=\"0 0 24 24\" class=\"ds-star\"><path d=\"M12 2.8l2.75 5.9 6.45.75-4.78 4.4 1.3 6.37L12 17.02 6.28 20.22l1.3-6.37L2.8 9.45l6.45-.75z\"/></svg><svg viewBox=\"0 0 24 24\" class=\"ds-star\"><path d=\"M12 2.8l2.75 5.9 6.45.75-4.78 4.4 1.3 6.37L12 17.02 6.28 20.22l1.3-6.37L2.8 9.45l6.45-.75z\"/></svg></span></div>",
-      "css": ".ds-stars-row{display:grid;grid-template-columns:1fr auto;align-items:center;padding:10px 0;border-bottom:1px solid rgb(243 233 221 / .17);font-family:Jost,Futura,'Avenir Next',system-ui,sans-serif;color:var(--cream,#f3e9dd)}.ds-stars-label{font-weight:500;font-size:16.5px;line-height:1.25}.ds-stars-label small{display:block;font-weight:400;font-size:13.5px;color:#d5b6b0}.ds-stars{display:flex}.ds-star{width:30px;height:30px;padding:7px 7px 8px;box-sizing:content-box;fill:transparent;stroke:rgb(243 233 221 / .46);stroke-width:1.3;stroke-linejoin:round;transition:fill .18s cubic-bezier(.16,1,.3,1),stroke .18s cubic-bezier(.16,1,.3,1)}.ds-star:hover{stroke:var(--brass-hi,#e3c681)}.ds-star.is-on{fill:var(--brass,#c9a45c);stroke:var(--brass,#c9a45c)}"
+      "name": "Nacht-Karte",
+      "kind": "card",
+      "refersTo": "card-night",
+      "description": "Feierliche Fläche mit Sternenhimmel; Auszeichnung, Preis-Strahl.",
+      "html": "<article class=\"ds-night\"><p class=\"ds-night-name\">Joanna</p><p class=\"ds-night-why\"><strong>Preis-Orakel:</strong> im Schnitt nur 31 % daneben</p></article>",
+      "css": ".ds-night { padding: 18px; border-radius: 16px; background: radial-gradient(circle, rgb(255 255 255 / .13) 1.2px, transparent 1.7px) 0 0 / 22px 22px, #1f3557; color: #c9d6ea; box-shadow: 0 12px 28px -14px rgb(19 35 60 / .55); } .ds-night-name { margin: 0; font: 400 34px/1.1 Gloock, Georgia, serif; color: #f5c96a; } .ds-night-why { margin: 6px 0 0; font: 400 17px/1.5 var(--sans, Figtree, system-ui, sans-serif); } .ds-night-why strong { color: #fff; }"
     },
     {
-      "name": "Preis-Strahl",
+      "name": "Türchen",
       "kind": "custom",
-      "refersTo": null,
-      "description": "Signatur der Auflösung: Tipps als Namensschilder auf einer Achse, echter Preis als Messingmarker, Sieger in Messing.",
-      "html": "<div class=\"ds-pl\"><div class=\"ds-pl-axis\"></div><span class=\"ds-pl-name\" style=\"left:20%\">Jonas</span><span class=\"ds-pl-name is-winner\" style=\"left:52%\">Lea</span><span class=\"ds-pl-name\" style=\"left:85%\">Tobi</span><span class=\"ds-pl-real\" style=\"left:56%\"></span></div>",
-      "css": ".ds-pl{position:relative;height:90px;font-family:Jost,Futura,'Avenir Next',system-ui,sans-serif}.ds-pl-axis{position:absolute;left:0;right:0;top:60px;height:2px;background:rgb(243 233 221 / .38)}.ds-pl-name{position:absolute;top:28px;transform:translateX(-50%);white-space:nowrap;font:500 13.5px/1 Jost,Futura,'Avenir Next',system-ui,sans-serif;padding:5px 9px;border-radius:999px;background:color-mix(in oklab,#f3e9dd 13%,#2f0d16);color:#f3e9dd;border:1px solid rgb(243 233 221 / .17)}.ds-pl-name.is-winner{background:var(--brass,#c9a45c);border-color:var(--brass,#c9a45c);color:var(--ink,#2b1418)}.ds-pl-real{position:absolute;top:6px;bottom:22px;width:3px;margin-left:-1.5px;border-radius:2px;background:var(--brass,#c9a45c)}.ds-pl-real::before{content:'';position:absolute;left:-6.5px;top:-6px;width:16px;height:16px;background:var(--brass-hi,#e3c681);transform:rotate(45deg);border-radius:2px;box-shadow:0 3px 8px rgb(0 0 0 / .4)}"
+      "refersTo": "door-tile",
+      "description": "Kleintürchen in Listen: geschlossen, offen (laufend), aufgelöst.",
+      "html": "<span class=\"ds-door\">1</span> <span class=\"ds-door is-open\">2</span> <span class=\"ds-door is-revealed\">3</span>",
+      "css": ".ds-door { display: inline-grid; place-items: center; width: 34px; height: 40px; border-radius: 7px; background: #1f3557; border: 1.5px dashed #e8b04b; color: #e8b04b; font: 400 21px/1 Gloock, Georgia, serif; } .ds-door.is-open { background: #c8323b; color: #f5c96a; } .ds-door.is-revealed { background: #fff; border-color: #8394ad; color: #4f6585; }"
+    },
+    {
+      "name": "Großes Türchen",
+      "kind": "custom",
+      "refersTo": "door-tile-open",
+      "description": "Kopf der Gastseite: rotes Türchen halb offen vor der beleuchteten Nische; schwingt bei Hover (in der Vorschau) ganz auf.",
+      "html": "<div class=\"ds-scene\"><div class=\"ds-niche\"></div><div class=\"ds-scene-door\"><b>3</b></div></div>",
+      "css": ".ds-scene { position: relative; width: 340px; height: 220px; border-radius: 16px; background: radial-gradient(circle, rgb(255 255 255 / .13) 1.2px, transparent 1.7px) 0 0 / 22px 22px, #1f3557; perspective: 1100px; overflow: hidden; } .ds-niche, .ds-scene-door { position: absolute; left: 18px; top: 18px; bottom: 18px; width: 52%; border-radius: 10px; } .ds-niche { background: radial-gradient(120% 65% at 50% 100%, rgb(245 201 106 / .24), transparent 72%), #13233c; box-shadow: inset 0 6px 16px rgb(0 0 0 / .55); } .ds-scene-door { display: grid; place-items: center; background: #c8323b; border: 2px dashed #e8b04b; transform-origin: left center; transform: rotateY(-46deg); box-shadow: 14px 14px 28px -12px rgb(0 0 0 / .6); transition: transform 1.6s cubic-bezier(.16,1,.3,1); } .ds-scene-door::after { content: \"\"; position: absolute; right: 9%; top: 50%; width: 9px; height: 9px; border-radius: 50%; background: #e8b04b; } .ds-scene-door b { font: 400 110px/1 Gloock, Georgia, serif; color: #f5c96a; } .ds-scene:hover .ds-scene-door { transform: rotateY(-74deg); }"
     }
   ],
   "narrative": {
-    "northStar": "Der Wein ist der Bildschirm",
-    "overview": "Die Fläche ist tiefes, dunkles Bordeaux und nimmt bei jedem Wein dessen Glasfarbe an. Darauf liegt ein cremefarbenes Etikett mit doppelter Haarlinie, das die Fakten trägt wie eine echte Flaschenbeschriftung. Messing ist das einzige Signal: Sterne, gewählte Chips, Hauptknopf, Sieger und der Preis-Marker. Alles andere ist Creme in abgestuften Deckkräften.\n\nDie App tritt zurück. Keine Karten-Raster, kein Neon, kein Konfetti. Trennung entsteht durch Haarlinien und Abstand, nicht durch Kästen. Drei Oberflächen teilen ein Stylesheet: Gast (Handy, eine Spalte), Steuerung (Handy, Panels) und Leinwand (TV, dieselbe Welt im Raummaßstab).",
+    "northStar": "Der Adventskalender im hellen Wohnzimmer",
+    "overview": "Sechs Weine, sechs Türchen. Jeder Wein steckt hinter einem nummerierten Türchen eines nachtblauen Kalenders; die Auflösung öffnet es. Der Grund ist ein helles Eisblau, darauf liegen weiße Karten wie aus Karton. Wo der Abend feierlich wird (Kalender, Moderationsleiste, Preis-Strahl, Auszeichnungen, Leiste am Fernseher), wechselt die Fläche in Nachtblau mit einem fein gedruckten Sternenmuster. Rot und Gold sind die Farben der Türchen und tauchen sonst nur sparsam auf.\n\nDie Stimmung ist gemütlich-winterlich und fröhlich, für einen normal hellen Raum gebaut: hoher Kontrast, große Bedienflächen, kein Dunkelmodus. Abgelehnt sind der dunkle, gediegene Weinkeller und die bunte Quiz-App mit Konfetti.\n\nAlle drei Oberflächen (Gast, Gastgeberin, Fernseher) teilen ein Stylesheet und dieselben Bausteine. Der Fernseher spielt dieselbe Welt im Raummaßstab: Maße in rem, die Grundschrift wird so gewählt, dass die Seite 1920×1080 genau füllt und nie scrollt.",
     "keyCharacteristics": [
-      "Fläche je Wein getönt über `--tint`, sanft überblendet (1,4 s).",
-      "Bodoni Moda in gesperrten Versalien für Weinnamen, Kursive für Jahrgang und Zitate; Jost für alles Bedienbare.",
-      "Messing als einziger Akzent, Creme-Linien statt Flächen.",
-      "Gestaffelte Auflösung als Höhepunkt, Preis-Strahl als Signatur.",
-      "Dunkel, kontrastreich, große Tippflächen für wenig Licht."
+      "Eisblauer Grund, weiße Karten, nachtblaue „Nacht\"-Flächen mit Punkt-Sternenhimmel.",
+      "Türchen mit gestrichelter Goldstanzung und Gloock-Ziffer; geöffnet ist das Türchen rot.",
+      "Gloock für Ziffern, Weinnamen, Preise und Titel; Figtree für alles Bedienbare.",
+      "Bewegung erzählt: Das Türchen schwingt auf, Ergebnisse bauen sich gestaffelt auf, der echte Preis fällt als goldener Stern herein."
     ],
     "rules": [
       {
-        "name": "The Glass Colour Rule",
-        "body": "Jeder Wein bringt seine Tönung als Hex-Wert mit (`tint` in den Weindaten), gesetzt per `setTint()` auf `--tint` am Wurzelelement. Fläche, Zweittext, Glasfüllung, Jahrgangsziffer (72 % Tönung in Tinte) und die aktuelle Zeile der Reihenfolge (26 % Tönung) leiten sich daraus ab. Nie eine Wein-Farbe direkt in ein Bauteil schreiben; immer über `--tint`. Ohne aktuellen Wein und im Finale gilt die Standardtönung.",
+        "name": "Die Goldregel",
+        "body": "Gold steht nur auf Nachtblau oder als Fläche mit nachtblauer Schrift (Sieger, Platz 1). Nie goldene Schrift auf Weiß oder Eisblau.",
         "section": "colors"
       },
       {
-        "name": "The One Metal Rule",
-        "body": "Messing ist der einzige Akzent. Es markiert Wahl, Wert und Sieg, nie Dekoration. Keine zweite Akzentfarbe, keine farbigen Leuchteffekte.",
+        "name": "Die Türchenrot-Regel",
+        "body": "Rot markiert Sterne, das Aktuelle und die eine nächste Aktion. Je Karte bzw. Aktionsleiste höchstens ein roter Knopf; die Gastseite hat genau einen.",
         "section": "colors"
       },
       {
-        "name": "The Label Voice Rule",
-        "body": "Bodoni gehört dem Wein: Namen, Jahrgänge, Preise, Zitate, Überschriften. Alles, was man antippt oder abliest, um zu bedienen, ist Jost.",
+        "name": "Die Nachtregel",
+        "body": "Nachtblaue Flächen tragen immer den Punkt-Sternenhimmel (Weiß 13 %, Raster 22 px). Darauf steht Text in Weiß oder den Auf-Nacht-Tönen.",
+        "section": "colors"
+      },
+      {
+        "name": "Die Ziffernregel",
+        "body": "Jede Zahl, die etwas bedeutet (Türchennummer, Preis, Durchschnitt, Rang, Zähler), steht in Gloock. Bedienelemente und Listenwerte bleiben in Figtree mit Tabellenziffern.",
         "section": "typography"
       },
       {
-        "name": "The Numbers Rule",
-        "body": "Ziffern sind immer Versalziffern; in Listen, Preisen und Rängen zusätzlich tabellarisch.",
-        "section": "typography"
-      },
-      {
-        "name": "The Room Scale Rule",
-        "body": "Die Leinwand ist auf 1920×1080 aus 2–4 m Entfernung ausgelegt und scrollt nie. Alle TV-Größen sind in `rem` angegeben; `fitToScreen` sucht per Bisektion die größte Wurzel-Schriftgröße, bei der der Inhalt in die Höhe passt (höchstens 16px in der Lobby, sonst bis 20,8px, mindestens 10px). Neue TV-Elemente deshalb immer in `rem`, nie in px. Auflösung zweispaltig (Noten und Aromen links, Preis-Strahl und Tipps rechts), Tippliste ab sieben Einträgen zweispaltig.",
-        "section": "layout"
-      },
-      {
-        "name": "The Black Shadow Rule",
-        "body": "Schatten sind schwarz und fallen nach unten. Keine farbigen Glows, kein Leuchten, kein Hintergrund-Weichzeichner.",
+        "name": "Die Kartonregel",
+        "body": "Weiße Karten haben keinen Rand, nur den Kartonschatten. Ränder (1.5px) gehören Feldern, Ghost-Knöpfen und Chips.",
         "section": "elevation"
       }
     ],
     "dos": [
-      "**Do** jede weinbezogene Farbe aus `--tint` ableiten und die Tönung nur über `setTint()` setzen.",
-      "**Do** Messing nur für Wahl, Wert und Sieg verwenden.",
-      "**Do** Abschnitte mit Haarlinien und Abstand trennen, nicht mit Kästen.",
-      "**Do** Tippflächen mindestens 42px hoch halten (Knöpfe 52px, Sterne 44×46px).",
-      "**Do** Icons als Inline-SVG mit `currentColor` bauen.",
-      "**Do** auf der Leinwand alle Größen in `rem` angeben, damit `fitToScreen` greift.",
-      "**Do** neue Enthüllungen über `data-step` in die bestehende Staffel einhängen."
+      "Do Nachtblau für alles Feierliche nehmen und immer mit dem Punkt-Sternenhimmel drucken.",
+      "Do Türchen als Mittel der Erzählung benutzen: verbergen, halb öffnen, ganz öffnen.",
+      "Do Ergebnisse gestaffelt aufbauen (0,8 s, Easing cubic-bezier(.16, 1, .3, 1)) und bei reduzierter Bewegung alles sofort zeigen.",
+      "Do die Weintönung nur für die Glasfüllung verwenden.",
+      "Do am Fernseher in rem bauen und die Seite an den Bildschirm anpassen statt zu scrollen."
     ],
     "donts": [
-      "**Don't** kleine Versalienzeilen (Eyebrows) über Überschriften setzen. Versalienzeilen stehen auf dem Etikett, als Status oder unter einem Titel.",
-      "**Don't** Emoji als Icons verwenden.",
-      "**Don't** farbige Glows, Leuchtschatten oder Neon einsetzen; Schatten sind schwarz.",
-      "**Don't** `backdrop-filter` oder Weichzeichner verwenden; klebende Leisten tragen die volle Weinfläche.",
-      "**Don't** Karten-Raster, Konfetti oder eine zweite Akzentfarbe einführen.",
-      "**Don't** Preis oder Geschmacksprofil vor der Auflösung zeigen."
+      "Don't goldene Schrift auf Weiß oder Eisblau setzen.",
+      "Don't Rot als Dekor oder für Nebenaktionen verwenden; Nebenaktionen sind Ghost-Knöpfe oder Textlinks.",
+      "Don't in den dunklen Weinkeller oder die bunte Quiz-App kippen: kein Dunkelmodus, kein Konfetti, keine Regenbogenfarben.",
+      "Don't weiße Karten mit Rand versehen oder harte, versetzte Schatten verwenden.",
+      "Don't eine dritte Schrift einführen oder Gloock für Bedienelemente nutzen."
     ]
   }
 }
