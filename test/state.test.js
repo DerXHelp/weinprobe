@@ -173,13 +173,26 @@ test('Gastgeberin bewertet mit, schätzt aber keinen Preis', () => {
   assert.equal(again.host, true);
 });
 
-test('Moderation und Namensauswahl: nur mit Admin-Cookie', () => {
+test('Gastgeberin per Name: Startbildschirm zuerst, Steuerung später', () => {
+  const ev = { host: 'Ines', guests: ['Kirsten', 'Ines'] };
+  assert.equal(S.isHostName(ev, ' ines '), true);
+  assert.equal(S.isHostName(ev, 'Kirsten'), false);
+  assert.equal(S.isHostName({}, 'Ines'), false);
+  const s = S.createState(wines);
+  const ines = S.join(s, 'Ines', { host: S.isHostName(ev, 'Ines') });
+  assert.equal(ines.host, true);
+  S.setCurrent(s, wines, s.order[0]);
+  // ohne Preis-Tipp gültig, weil sie die Preise kennt
+  S.rate(s, wines, ines.id, s.order[0], { look: 4, nose: 4, taste: 4, finish: 4, overall: 4, aromas: [] }, catalog.aromaChoices);
+});
+
+test('Moderation und Namensauswahl', () => {
   const ev = { host: 'Ines', guests: ['Kirsten', 'Boris', 'Ines'] };
   const cat = { ...catalog, event: ev };
   const s = S.createState(wines);
   const k = S.join(s, 'Kirsten');
   const guest = guestView(s, cat, k.id);
-  assert.deepEqual(guest.invited, ['Boris']);
+  assert.deepEqual(guest.invited, ['Boris', 'Ines']);
   assert.equal(guest.moderation, undefined);
   const host = guestView(s, cat, k.id, { admin: true });
   assert.deepEqual(host.invited, ['Boris', 'Ines']);

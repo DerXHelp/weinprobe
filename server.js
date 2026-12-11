@@ -200,7 +200,8 @@ async function handleApi(req, res, route, url) {
 
   switch (route) {
     case 'join': {
-      const guest = mutate(() => S.join(state, body.name, { host: S.isAdmin(state, adminToken(req)) }));
+      const host = S.isAdmin(state, adminToken(req)) || S.isHostName(catalog.event, body.name);
+      const guest = mutate(() => S.join(state, body.name, { host }));
       return sendJson(res, 200, { guestId: guest.id, name: guest.name, host: !!guest.host });
     }
     case 'rate': {

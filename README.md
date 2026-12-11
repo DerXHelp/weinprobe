@@ -22,6 +22,8 @@ Ines moderiert und bewertet mit, alles vom eigenen Handy. Preise schätzt sie ni
    Adresse, nicht über Server und Port, denn der QR-Code zeigt die Adresse, mit der die Leinwand geöffnet wurde. Danach braucht der Fernseher keine Bedienung mehr.
 2. Ines meldet sich auf ihrem Handy unter https://weinprobe.volodko.tech/admin an und tippt „Als Ines mitmachen“. Sie landet in der Gastansicht,
    oben mit der Moderationsleiste: wer da ist, wer noch fehlt, und genau ein Knopf für den nächsten Schritt.
+   Andersherum geht es auch: auf dem Startbildschirm „Ines“ antippen, später unten auf „Gastgeberin“ und anmelden.
+   Am Namen erkennt die App sie als Gastgeberin, ein Preisfeld bekommt sie so oder so nicht.
 3. Die Gäste scannen den QR-Code und tippen ihren Namen an (Kirsten, Boris, Karin, Michael, Joanna).
    Wer nicht auf der Liste steht, tippt seinen Namen ein.
 4. Leiste: „Ersten Wein starten“. Alle Handys und der Fernseher springen auf den Wein. Ines bewertet wie alle,
@@ -36,8 +38,9 @@ entfernen, Zurücksetzen. Dort stehen auch Preise und Aromenprofile vorab. Wer b
 will, schaut vor der Auflösung nicht hinein.
 
 Gäste und Gastgeberin stehen in `data/event.json` (`host` und `guests`). Die Namen erscheinen als Knöpfe
-auf dem Handy und als Liste auf dem Fernseher. Den Knopf mit dem Namen der Gastgeberin sieht nur, wer
-angemeldet ist.
+auf dem Handy und als Liste auf dem Fernseher. Wer schon beigetreten ist, verschwindet aus den
+Knöpfen. Fehlt ein Name, hat sich jemand schon so angemeldet (etwa beim Testen): in `/admin` den Gast entfernen
+oder vor dem Abend „Zurücksetzen“.
 
 Bei einem Versehen: „Bewertung wieder öffnen“ nimmt die Auflösung zurück. Doppelt angemeldete Gäste lassen sich entfernen.
 
