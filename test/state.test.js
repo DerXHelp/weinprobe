@@ -192,10 +192,10 @@ test('Moderation und Namensauswahl', () => {
   const s = S.createState(wines);
   const k = S.join(s, 'Kirsten');
   const guest = guestView(s, cat, k.id);
-  assert.deepEqual(guest.invited, ['Boris', 'Ines']);
+  assert.deepEqual(guest.invited, ['Kirsten', 'Boris', 'Ines']);
   assert.equal(guest.moderation, undefined);
   const host = guestView(s, cat, k.id, { admin: true });
-  assert.deepEqual(host.invited, ['Boris', 'Ines']);
+  assert.deepEqual(host.invited, ['Kirsten', 'Boris', 'Ines']);
   assert.equal(host.moderation.next.id, s.order[0]);
   assert.deepEqual(host.moderation.notJoined, ['Boris', 'Ines']);
   S.setCurrent(s, wines, s.order[0]);

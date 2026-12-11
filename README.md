@@ -38,9 +38,9 @@ entfernen, Zurücksetzen. Dort stehen auch Preise und Aromenprofile vorab. Wer b
 will, schaut vor der Auflösung nicht hinein.
 
 Gäste und Gastgeberin stehen in `data/event.json` (`host` und `guests`). Die Namen erscheinen als Knöpfe
-auf dem Handy und als Liste auf dem Fernseher. Wer schon beigetreten ist, verschwindet aus den
-Knöpfen. Fehlt ein Name, hat sich jemand schon so angemeldet (etwa beim Testen): in `/admin` den Gast entfernen
-oder vor dem Abend „Zurücksetzen“.
+auf dem Handy und als Liste auf dem Fernseher. Auf dem Handy stehen immer alle
+Namen. Wer seinen Namen ein zweites Mal antippt, etwa nach einem Handywechsel, ist wieder derselbe Gast.
+Vor dem Abend in `/admin` „Zurücksetzen“, damit keine Testdaten übrig sind.
 
 Bei einem Versehen: „Bewertung wieder öffnen“ nimmt die Auflösung zurück. Doppelt angemeldete Gäste lassen sich entfernen.
 
