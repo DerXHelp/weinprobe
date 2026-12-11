@@ -25,28 +25,27 @@
       "grapeInfo": "Malvasía ist keine einzelne Sorte, sondern eine ganze Familie alter Reben aus dem Mittelmeerraum. Typisch sind ein blumiger Duft und Noten von Steinobst."
     },
     {
-      "id": "calandio",
+      "id": "atteca",
       "nr": 2,
-      "name": "Calandio Monastrell",
-      "vintage": 2025,
+      "name": "Atteca Black Label",
+      "vintage": 2023,
       "type": "Rotwein",
-      "tint": "#8e1b3a",
+      "tint": "#7e1a2c",
       "country": "Spanien",
-      "region": "Jumilla",
-      "grapes": "Monastrell",
-      "intro": "Monastrell, in Frankreich Mourvèdre genannt, ist die Leitrebsorte von Jumilla im heißen, trockenen Hochland von Murcia. Sie bringt dunkle, sonnige Rotweine hervor.",
-      "facts": [],
-      "pairing": "",
-      "profile": [
-        { "cat": "Fruchtig", "notes": "Schwarzkirsche" },
-        { "cat": "Pflanzlich", "notes": "balsamische Noten" },
-        { "cat": "Würzig", "notes": "Rosmarin, Thymian, mediterrane Kräuter" }
+      "region": "D.O.P. Calatayud, Aragón",
+      "grapes": "Garnacha",
+      "intro": "Calatayud liegt im Hochland von Aragón, südwestlich von Saragossa. Auf kargen Schieferböden wachsen hier alte Garnacha-Reben. Der Wein stammt von der Familie Gil (Juan Gil) und ist vegan.",
+      "facts": [
+        { "label": "Falstaff", "value": "92 Punkte" },
+        { "label": "Dilger", "value": "92 Punkte" }
       ],
-      "price": 9.95,
+      "pairing": "",
+      "profile": [],
+      "price": 13.95,
       "volume": "0,75 l",
       "image": "img/wein-2.png",
-      "geo": { "lat": 38.47, "lon": -1.33 },
-      "grapeInfo": "Monastrell reift spät und braucht viel Sonne. Die dicken Beerenschalen geben dunkle Farbe, reife Frucht und kräftige Gerbstoffe."
+      "geo": { "lat": 41.35, "lon": -1.64 },
+      "grapeInfo": "Garnacha, in Frankreich Grenache genannt, stammt vermutlich aus Aragón. Alte Reben tragen wenig, ergeben aber konzentrierte, vollmundige Weine mit reifer roter Frucht."
     },
     {
       "id": "sebastiao",
