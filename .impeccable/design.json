@@ -1,0 +1,484 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T09:38:47.343Z",
+  "title": "Design System: Weinprobe",
+  "extensions": {
+    "colorMeta": {
+      "tint-default": {
+        "role": "primary",
+        "displayName": "Standard-Tönung (Bordeaux)",
+        "tonalRamp": [
+          "#220004",
+          "#490b1a",
+          "#732635",
+          "#a04352",
+          "#c66975",
+          "#e7929c",
+          "#ffbac1",
+          "#ffdae1"
+        ],
+        "perWineTints": {
+          "weisswein": "#d9b45a",
+          "rot-1": "#8e1b3a",
+          "rot-2": "#6d1730",
+          "rot-3": "#9c2437",
+          "rot-4": "#7a2a24",
+          "rot-5": "#4a1426"
+        }
+      },
+      "base": {
+        "role": "neutral",
+        "displayName": "Tiefgrund",
+        "tonalRamp": [
+          "#140709",
+          "#342024",
+          "#563d42",
+          "#7a5d62",
+          "#9e8085",
+          "#c2a5aa",
+          "#e4c9ce",
+          "#ffe8eb"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Weinfläche",
+        "tonalRamp": [
+          "#170509",
+          "#391d23",
+          "#5d3940",
+          "#835961",
+          "#a87b83",
+          "#caa2a9",
+          "#ebc6cc",
+          "#ffe5ea"
+        ],
+        "canonical": "color-mix(in oklab, var(--tint) 24%, var(--base))"
+      },
+      "raised": {
+        "role": "neutral",
+        "displayName": "Angehobene Fläche",
+        "tonalRamp": [
+          "#170509",
+          "#381d23",
+          "#5c3a40",
+          "#825961",
+          "#a77c84",
+          "#caa2a9",
+          "#eac6cc",
+          "#ffe5ea"
+        ],
+        "canonical": "color-mix(in oklab, var(--cream) 5%, var(--ground))"
+      },
+      "cream": {
+        "role": "neutral",
+        "displayName": "Creme",
+        "tonalRamp": [
+          "#0f0a05",
+          "#2c251d",
+          "#4c443a",
+          "#6d655a",
+          "#91887d",
+          "#b6aca1",
+          "#d8cfc5",
+          "#f5ede3"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Tinte",
+        "tonalRamp": [
+          "#150709",
+          "#342023",
+          "#573d41",
+          "#7a5d61",
+          "#9f8084",
+          "#c3a5a9",
+          "#e4c9cd",
+          "#ffe8ea"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Blasse Tinte",
+        "tonalRamp": [
+          "#160604",
+          "#371f1b",
+          "#5a3c37",
+          "#7f5c56",
+          "#a47f78",
+          "#c7a59e",
+          "#e8c9c3",
+          "#ffe7e2"
+        ]
+      },
+      "brass": {
+        "role": "primary",
+        "displayName": "Messing",
+        "tonalRamp": [
+          "#170700",
+          "#382100",
+          "#5c3f00",
+          "#82600c",
+          "#a6833e",
+          "#c8a96f",
+          "#e8cd9b",
+          "#ffebc0"
+        ]
+      },
+      "brass-hi": {
+        "role": "primary",
+        "displayName": "Helles Messing",
+        "tonalRamp": [
+          "#150800",
+          "#352300",
+          "#584100",
+          "#7d6219",
+          "#a08644",
+          "#c3ab74",
+          "#e4cf9f",
+          "#ffedc3"
+        ]
+      },
+      "text-2": {
+        "role": "neutral",
+        "displayName": "Gedämpfter Text",
+        "tonalRamp": [
+          "#150705",
+          "#34211d",
+          "#573e3a",
+          "#7a5f59",
+          "#9e817c",
+          "#c3a7a1",
+          "#e4cac5",
+          "#ffe9e4"
+        ],
+        "canonical": "color-mix(in oklab, var(--cream) 74%, var(--tint))"
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Haarlinie",
+        "tonalRamp": [
+          "#0f0a05",
+          "#2c251d",
+          "#4c443a",
+          "#6d655a",
+          "#91887d",
+          "#b6aca1",
+          "#d8cfc5",
+          "#f5ede3"
+        ],
+        "canonical": "color-mix(in oklab, var(--cream) 17%, transparent)"
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Kräftige Linie",
+        "tonalRamp": [
+          "#0f0a05",
+          "#2c251d",
+          "#4c443a",
+          "#6d655a",
+          "#91887d",
+          "#b6aca1",
+          "#d8cfc5",
+          "#f5ede3"
+        ],
+        "canonical": "color-mix(in oklab, var(--cream) 38%, transparent)"
+      },
+      "wine": {
+        "role": "neutral",
+        "displayName": "Glasfüllung",
+        "tonalRamp": [
+          "#1f0006",
+          "#45111f",
+          "#6e2c3b",
+          "#99495a",
+          "#be6d7d",
+          "#e096a3",
+          "#febdc7",
+          "#ffdde6"
+        ],
+        "canonical": "color-mix(in oklab, var(--tint), #fff 14%)"
+      },
+      "danger": {
+        "role": "error",
+        "displayName": "Fehler",
+        "tonalRamp": [
+          "#200000",
+          "#46130c",
+          "#6f2e25",
+          "#9a4c3f",
+          "#bf7063",
+          "#e1998c",
+          "#ffbfb3",
+          "#ffdfd4"
+        ]
+      },
+      "ok": {
+        "role": "success",
+        "displayName": "Erledigt",
+        "tonalRamp": [
+          "#040f00",
+          "#1c2c05",
+          "#374d1d",
+          "#567038",
+          "#79945c",
+          "#9fb887",
+          "#c4daaf",
+          "#e3f6d1"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Seitentitel bei Beitritt, Lobby, Login, Finale; Versalien."
+      },
+      "wine-name": {
+        "displayName": "Weinname",
+        "purpose": "Name auf dem Etikett und in der TV-Auflösung; Versalien."
+      },
+      "vintage": {
+        "displayName": "Jahrgang",
+        "purpose": "Kursive Jahrgangsziffer auf dem Etikett, in Tönung gefärbt."
+      },
+      "numeral": {
+        "displayName": "Ziffer",
+        "purpose": "Preis-Eingabe, echter Preis, Ränge."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Abschnittstitel."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Feld- und Ergebnisüberschriften."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Einleitungen in Lobby und Login."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Fließtext und Bedienung."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Knopfbeschriftung."
+      },
+      "label-caps": {
+        "displayName": "Versalienzeile",
+        "purpose": "Etikett-Herkunft und -Bezeichner, Status, Spaltenköpfe; 11–13px, .12–.16em. Nie über einer Überschrift."
+      }
+    },
+    "shadows": [
+      {
+        "name": "label",
+        "value": "0 14px 34px -10px rgb(0 0 0 / .55), 0 2px 6px rgb(0 0 0 / .25)",
+        "purpose": "Nur das Etikett."
+      },
+      {
+        "name": "bottle",
+        "value": "drop-shadow(0 18px 18px rgb(0 0 0 / .5))",
+        "purpose": "Flaschenbilder (filter), dazu radialer Bodenschatten."
+      },
+      {
+        "name": "floating",
+        "value": "0 10px 30px rgb(0 0 0 / .4)",
+        "purpose": "Statusmeldung unten."
+      },
+      {
+        "name": "ready",
+        "value": "0 8px 20px -8px rgb(0 0 0 / .6)",
+        "purpose": "Hauptknopf, wenn die Bewertung vollständig ist."
+      },
+      {
+        "name": "price-pin",
+        "value": "0 3px 8px rgb(0 0 0 / .4)",
+        "purpose": "Messingraute des echten Preises."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Einzige Kurve für alle Übergänge."
+      },
+      {
+        "name": "tint-change",
+        "value": "1.4s",
+        "purpose": "Fläche und Kopfzeile wechseln die Tönung."
+      },
+      {
+        "name": "state",
+        "value": "0.2s–0.25s",
+        "purpose": "Rand, Fläche, Farbe von Knöpfen, Chips, Feldern."
+      },
+      {
+        "name": "press",
+        "value": "0.12s",
+        "purpose": "Knopf 1px nach unten, Stern auf .88."
+      },
+      {
+        "name": "reveal-steps",
+        "value": "1: 0ms, 2: 1400ms, 3: 2800ms, 4: 4600ms, 5: 7000ms, Sieger: 7700ms",
+        "purpose": "Gestaffelte Auflösung über data-step und playReveal; nur bis 9 s nach der Auflösung."
+      },
+      {
+        "name": "reveal-enter",
+        "value": "opacity + translateY(14px), 0.8s",
+        "purpose": "Einblenden je Abschnitt."
+      },
+      {
+        "name": "price-pin-drop",
+        "value": "translateY(-40px) 1.1s, opacity 0.6s",
+        "purpose": "Echter Preis fällt auf den Strahl."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition: none; animation: none",
+        "purpose": "Bei prefers-reduced-motion keine Übergänge, Auflösung sofort als Endbild."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide-phone",
+        "value": "520px"
+      },
+      {
+        "name": "admin-order",
+        "value": "560px"
+      },
+      {
+        "name": "tv",
+        "value": "1920x1080, rem-skaliert durch fitToScreen (10px bis 16px Lobby, bis 20.8px sonst)"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Hauptknopf",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Eine Hauptaktion je Ansicht, z. B. „Bewertung abgeben“ in der Aktionsleiste.",
+      "html": "<button class=\"ds-btn-primary\">Bewertung abgeben</button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border:1px solid transparent;border-radius:12px;background:var(--brass,#c9a45c);color:var(--ink,#2b1418);font:600 16px/1.1 Jost,Futura,'Avenir Next',system-ui,sans-serif;letter-spacing:.02em;cursor:pointer;transition:background-color .25s cubic-bezier(.16,1,.3,1),transform .12s cubic-bezier(.16,1,.3,1)}.ds-btn-primary:hover{background:var(--brass-hi,#e3c681)}.ds-btn-primary:active{transform:translateY(1px)}.ds-btn-primary:focus-visible{outline:2px solid var(--brass-hi,#e3c681);outline-offset:3px}"
+    },
+    {
+      "name": "Ghost-Knopf",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Nebenaktionen neben dem Hauptknopf und in der Steuerung.",
+      "html": "<button class=\"ds-btn-ghost\">Ändern</button>",
+      "css": ".ds-btn-ghost{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border:1px solid rgb(243 233 221 / .38);border-radius:12px;background:transparent;color:var(--cream,#f3e9dd);font:600 16px/1.1 Jost,Futura,'Avenir Next',system-ui,sans-serif;letter-spacing:.02em;cursor:pointer;transition:border-color .25s cubic-bezier(.16,1,.3,1)}.ds-btn-ghost:hover{border-color:var(--brass,#c9a45c)}.ds-btn-ghost:focus-visible{outline:2px solid var(--brass-hi,#e3c681);outline-offset:3px}"
+    },
+    {
+      "name": "Aromen-Chip",
+      "kind": "chip",
+      "refersTo": "chip-aroma",
+      "description": "Mehrfachauswahl beim Aromen-Ratespiel; gewählt in Messing.",
+      "html": "<div style=\"display:flex;gap:8px\"><label class=\"ds-chip\"><input type=\"checkbox\"><span>Fruchtig</span></label><label class=\"ds-chip\"><input type=\"checkbox\" checked><span>Würzig</span></label></div>",
+      "css": ".ds-chip{position:relative;cursor:pointer;font-family:Jost,Futura,'Avenir Next',system-ui,sans-serif;color:var(--cream,#f3e9dd)}.ds-chip input{position:absolute;opacity:0;pointer-events:none}.ds-chip span{display:inline-flex;align-items:center;min-height:42px;padding:0 17px;border:1px solid rgb(243 233 221 / .38);border-radius:999px;font-weight:500;font-size:15.5px;transition:background-color .2s cubic-bezier(.16,1,.3,1),border-color .2s cubic-bezier(.16,1,.3,1),color .2s cubic-bezier(.16,1,.3,1)}.ds-chip:hover span{border-color:var(--brass,#c9a45c)}.ds-chip input:checked+span{background:var(--brass,#c9a45c);border-color:var(--brass,#c9a45c);color:var(--ink,#2b1418)}.ds-chip input:focus-visible+span{outline:2px solid var(--brass-hi,#e3c681);outline-offset:2px}"
+    },
+    {
+      "name": "Textfeld",
+      "kind": "input",
+      "refersTo": "input-text",
+      "description": "Name beim Beitritt, Login, Notiz.",
+      "html": "<input class=\"ds-input\" placeholder=\"Dein Name\">",
+      "css": ".ds-input{width:100%;background:rgb(243 233 221 / .07);border:1px solid rgb(243 233 221 / .38);border-radius:12px;color:var(--cream,#f3e9dd);font:400 19px/1.3 Jost,Futura,'Avenir Next',system-ui,sans-serif;padding:14px 16px;transition:border-color .2s cubic-bezier(.16,1,.3,1),background-color .2s cubic-bezier(.16,1,.3,1)}.ds-input::placeholder{color:rgb(243 233 221 / .42)}.ds-input:focus{outline:none;border-color:var(--brass,#c9a45c);background:rgb(243 233 221 / .1)}"
+    },
+    {
+      "name": "Preis-Eingabe",
+      "kind": "input",
+      "refersTo": "price-input",
+      "description": "Preis-Tipp als große Bodoni-Ziffer auf einer Unterlinie.",
+      "html": "<label class=\"ds-price\"><input inputmode=\"decimal\" value=\"24,90\"><span>€</span></label>",
+      "css": ".ds-price{display:flex;align-items:baseline;gap:8px;border-bottom:2px solid rgb(243 233 221 / .38);transition:border-color .2s cubic-bezier(.16,1,.3,1)}.ds-price:focus-within{border-color:var(--brass,#c9a45c)}.ds-price input{width:100%;border:0;background:transparent;padding:4px 0;font:500 44px/1.1 'Bodoni Moda','Bodoni 72',Didot,Georgia,serif;color:var(--cream,#f3e9dd);font-variant-numeric:lining-nums tabular-nums;outline:none}.ds-price span{font:400 32px 'Bodoni Moda','Bodoni 72',Didot,Georgia,serif;color:#d5b6b0}"
+    },
+    {
+      "name": "Etikett",
+      "kind": "card",
+      "refersTo": "label-card",
+      "description": "Signatur: Creme-Etikett mit doppelter Haarlinie, trägt die Fakten des Weins.",
+      "html": "<div class=\"ds-label\"><div class=\"ds-label-frame\"><h2 class=\"ds-label-name\">Terra Hispania Gran Reserva</h2><div class=\"ds-label-vintage\">2019</div><p class=\"ds-label-origin\">D.O.Ca. Rioja<br>Spanien</p></div></div>",
+      "css": ".ds-label{background:var(--cream,#f3e9dd);color:var(--ink,#2b1418);padding:5px;border-radius:3px;box-shadow:0 14px 34px -10px rgb(0 0 0 / .55),0 2px 6px rgb(0 0 0 / .25);max-width:260px}.ds-label-frame{border:1px solid color-mix(in oklab,#2b1418 55%,transparent);box-shadow:inset 0 0 0 3px #f3e9dd,inset 0 0 0 4px color-mix(in oklab,#2b1418 30%,transparent);padding:20px 14px 14px;text-align:center}.ds-label-name{margin:0;font:500 22px/1.14 'Bodoni Moda','Bodoni 72',Didot,Georgia,serif;text-transform:uppercase;letter-spacing:.085em}.ds-label-vintage{font:italic 500 38px/1 'Bodoni Moda','Bodoni 72',Didot,Georgia,serif;color:color-mix(in oklab,var(--tint,#7a1f33) 72%,#2b1418);margin-top:8px}.ds-label-origin{margin:12px 0 0;font:500 12.5px/1.4 Jost,Futura,'Avenir Next',system-ui,sans-serif;text-transform:uppercase;letter-spacing:.14em;color:#694842}"
+    },
+    {
+      "name": "Sternzeile",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Eine Bewertungskategorie mit fünf SVG-Sternen; gewählt in Messing.",
+      "html": "<div class=\"ds-stars-row\"><span class=\"ds-stars-label\">Nase<small>Duft im Glas</small></span><span class=\"ds-stars\"><svg viewBox=\"0 0 24 24\" class=\"ds-star is-on\"><path d=\"M12 2.8l2.75 5.9 6.45.75-4.78 4.4 1.3 6.37L12 17.02 6.28 20.22l1.3-6.37L2.8 9.45l6.45-.75z\"/></svg><svg viewBox=\"0 0 24 24\" class=\"ds-star is-on\"><path d=\"M12 2.8l2.75 5.9 6.45.75-4.78 4.4 1.3 6.37L12 17.02 6.28 20.22l1.3-6.37L2.8 9.45l6.45-.75z\"/></svg><svg viewBox=\"0 0 24 24\" class=\"ds-star is-on\"><path d=\"M12 2.8l2.75 5.9 6.45.75-4.78 4.4 1.3 6.37L12 17.02 6.28 20.22l1.3-6.37L2.8 9.45l6.45-.75z\"/></svg><svg viewBox=\"0 0 24 24\" class=\"ds-star\"><path d=\"M12 2.8l2.75 5.9 6.45.75-4.78 4.4 1.3 6.37L12 17.02 6.28 20.22l1.3-6.37L2.8 9.45l6.45-.75z\"/></svg><svg viewBox=\"0 0 24 24\" class=\"ds-star\"><path d=\"M12 2.8l2.75 5.9 6.45.75-4.78 4.4 1.3 6.37L12 17.02 6.28 20.22l1.3-6.37L2.8 9.45l6.45-.75z\"/></svg></span></div>",
+      "css": ".ds-stars-row{display:grid;grid-template-columns:1fr auto;align-items:center;padding:10px 0;border-bottom:1px solid rgb(243 233 221 / .17);font-family:Jost,Futura,'Avenir Next',system-ui,sans-serif;color:var(--cream,#f3e9dd)}.ds-stars-label{font-weight:500;font-size:16.5px;line-height:1.25}.ds-stars-label small{display:block;font-weight:400;font-size:13.5px;color:#d5b6b0}.ds-stars{display:flex}.ds-star{width:30px;height:30px;padding:7px 7px 8px;box-sizing:content-box;fill:transparent;stroke:rgb(243 233 221 / .46);stroke-width:1.3;stroke-linejoin:round;transition:fill .18s cubic-bezier(.16,1,.3,1),stroke .18s cubic-bezier(.16,1,.3,1)}.ds-star:hover{stroke:var(--brass-hi,#e3c681)}.ds-star.is-on{fill:var(--brass,#c9a45c);stroke:var(--brass,#c9a45c)}"
+    },
+    {
+      "name": "Preis-Strahl",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Signatur der Auflösung: Tipps als Namensschilder auf einer Achse, echter Preis als Messingmarker, Sieger in Messing.",
+      "html": "<div class=\"ds-pl\"><div class=\"ds-pl-axis\"></div><span class=\"ds-pl-name\" style=\"left:20%\">Jonas</span><span class=\"ds-pl-name is-winner\" style=\"left:52%\">Lea</span><span class=\"ds-pl-name\" style=\"left:85%\">Tobi</span><span class=\"ds-pl-real\" style=\"left:56%\"></span></div>",
+      "css": ".ds-pl{position:relative;height:90px;font-family:Jost,Futura,'Avenir Next',system-ui,sans-serif}.ds-pl-axis{position:absolute;left:0;right:0;top:60px;height:2px;background:rgb(243 233 221 / .38)}.ds-pl-name{position:absolute;top:28px;transform:translateX(-50%);white-space:nowrap;font:500 13.5px/1 Jost,Futura,'Avenir Next',system-ui,sans-serif;padding:5px 9px;border-radius:999px;background:color-mix(in oklab,#f3e9dd 13%,#2f0d16);color:#f3e9dd;border:1px solid rgb(243 233 221 / .17)}.ds-pl-name.is-winner{background:var(--brass,#c9a45c);border-color:var(--brass,#c9a45c);color:var(--ink,#2b1418)}.ds-pl-real{position:absolute;top:6px;bottom:22px;width:3px;margin-left:-1.5px;border-radius:2px;background:var(--brass,#c9a45c)}.ds-pl-real::before{content:'';position:absolute;left:-6.5px;top:-6px;width:16px;height:16px;background:var(--brass-hi,#e3c681);transform:rotate(45deg);border-radius:2px;box-shadow:0 3px 8px rgb(0 0 0 / .4)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Der Wein ist der Bildschirm",
+    "overview": "Die Fläche ist tiefes, dunkles Bordeaux und nimmt bei jedem Wein dessen Glasfarbe an. Darauf liegt ein cremefarbenes Etikett mit doppelter Haarlinie, das die Fakten trägt wie eine echte Flaschenbeschriftung. Messing ist das einzige Signal: Sterne, gewählte Chips, Hauptknopf, Sieger und der Preis-Marker. Alles andere ist Creme in abgestuften Deckkräften.\n\nDie App tritt zurück. Keine Karten-Raster, kein Neon, kein Konfetti. Trennung entsteht durch Haarlinien und Abstand, nicht durch Kästen. Drei Oberflächen teilen ein Stylesheet: Gast (Handy, eine Spalte), Steuerung (Handy, Panels) und Leinwand (TV, dieselbe Welt im Raummaßstab).",
+    "keyCharacteristics": [
+      "Fläche je Wein getönt über `--tint`, sanft überblendet (1,4 s).",
+      "Bodoni Moda in gesperrten Versalien für Weinnamen, Kursive für Jahrgang und Zitate; Jost für alles Bedienbare.",
+      "Messing als einziger Akzent, Creme-Linien statt Flächen.",
+      "Gestaffelte Auflösung als Höhepunkt, Preis-Strahl als Signatur.",
+      "Dunkel, kontrastreich, große Tippflächen für wenig Licht."
+    ],
+    "rules": [
+      {
+        "name": "The Glass Colour Rule",
+        "body": "Jeder Wein bringt seine Tönung als Hex-Wert mit (`tint` in den Weindaten), gesetzt per `setTint()` auf `--tint` am Wurzelelement. Fläche, Zweittext, Glasfüllung, Jahrgangsziffer (72 % Tönung in Tinte) und die aktuelle Zeile der Reihenfolge (26 % Tönung) leiten sich daraus ab. Nie eine Wein-Farbe direkt in ein Bauteil schreiben; immer über `--tint`. Ohne aktuellen Wein und im Finale gilt die Standardtönung.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Metal Rule",
+        "body": "Messing ist der einzige Akzent. Es markiert Wahl, Wert und Sieg, nie Dekoration. Keine zweite Akzentfarbe, keine farbigen Leuchteffekte.",
+        "section": "colors"
+      },
+      {
+        "name": "The Label Voice Rule",
+        "body": "Bodoni gehört dem Wein: Namen, Jahrgänge, Preise, Zitate, Überschriften. Alles, was man antippt oder abliest, um zu bedienen, ist Jost.",
+        "section": "typography"
+      },
+      {
+        "name": "The Numbers Rule",
+        "body": "Ziffern sind immer Versalziffern; in Listen, Preisen und Rängen zusätzlich tabellarisch.",
+        "section": "typography"
+      },
+      {
+        "name": "The Room Scale Rule",
+        "body": "Die Leinwand ist auf 1920×1080 aus 2–4 m Entfernung ausgelegt und scrollt nie. Alle TV-Größen sind in `rem` angegeben; `fitToScreen` sucht per Bisektion die größte Wurzel-Schriftgröße, bei der der Inhalt in die Höhe passt (höchstens 16px in der Lobby, sonst bis 20,8px, mindestens 10px). Neue TV-Elemente deshalb immer in `rem`, nie in px. Auflösung zweispaltig (Noten und Aromen links, Preis-Strahl und Tipps rechts), Tippliste ab sieben Einträgen zweispaltig.",
+        "section": "layout"
+      },
+      {
+        "name": "The Black Shadow Rule",
+        "body": "Schatten sind schwarz und fallen nach unten. Keine farbigen Glows, kein Leuchten, kein Hintergrund-Weichzeichner.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** jede weinbezogene Farbe aus `--tint` ableiten und die Tönung nur über `setTint()` setzen.",
+      "**Do** Messing nur für Wahl, Wert und Sieg verwenden.",
+      "**Do** Abschnitte mit Haarlinien und Abstand trennen, nicht mit Kästen.",
+      "**Do** Tippflächen mindestens 42px hoch halten (Knöpfe 52px, Sterne 44×46px).",
+      "**Do** Icons als Inline-SVG mit `currentColor` bauen.",
+      "**Do** auf der Leinwand alle Größen in `rem` angeben, damit `fitToScreen` greift.",
+      "**Do** neue Enthüllungen über `data-step` in die bestehende Staffel einhängen."
+    ],
+    "donts": [
+      "**Don't** kleine Versalienzeilen (Eyebrows) über Überschriften setzen. Versalienzeilen stehen auf dem Etikett, als Status oder unter einem Titel.",
+      "**Don't** Emoji als Icons verwenden.",
+      "**Don't** farbige Glows, Leuchtschatten oder Neon einsetzen; Schatten sind schwarz.",
+      "**Don't** `backdrop-filter` oder Weichzeichner verwenden; klebende Leisten tragen die volle Weinfläche.",
+      "**Don't** Karten-Raster, Konfetti oder eine zweite Akzentfarbe einführen.",
+      "**Don't** Preis oder Geschmacksprofil vor der Auflösung zeigen."
+    ]
+  }
+}

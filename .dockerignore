@@ -1,0 +1,10 @@
+.git
+.gitignore
+.impeccable
+node_modules
+state
+weine
+*.md
+Jenkinsfile
+Dockerfile
+.dockerignore

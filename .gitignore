@@ -1,0 +1,7 @@
+node_modules/
+state/
+.impeccable/review/
+.impeccable/mocks/
+
+# Ausgangsmaterial (Shop-Screenshots); die freigestellten Flaschen liegen in public/img
+weine/

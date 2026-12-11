@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#22090f">
+  <title>Weinprobe</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/bodoni-moda-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body class="page-guest">
+  <header class="topbar">
+    <div class="topbar-row">
+      <span id="where">Weinprobe</span>
+      <span id="who"></span>
+    </div>
+    <div id="mod" class="mod" hidden></div>
+  </header>
+  <main id="app" class="guest">
+    <p class="loading">Einen Moment …</p>
+  </main>
+  <p id="status" class="status" role="status" aria-live="polite"></p>
+  <script type="module" src="guest.js"></script>
+</body>
+</html>

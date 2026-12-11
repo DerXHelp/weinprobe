@@ -1,0 +1,159 @@
+{
+  "aromaChoices": ["Fruchtig", "Beerig", "Blumig", "Würzig", "Pflanzlich", "Geröstet", "Rauchig", "Mineralisch", "Erdig"],
+  "wines": [
+    {
+      "id": "lost-chapters",
+      "nr": 1,
+      "name": "Lost Chapters Malvasía",
+      "vintage": 2025,
+      "type": "Weißwein",
+      "tint": "#d9b45a",
+      "country": "Spanien",
+      "region": "D.O. Valencia",
+      "grapes": "Malvasía",
+      "intro": "Die Malvasía gehört zu den ältesten Rebsorten des Mittelmeerraums. In Valencia, zwischen Küste und Hinterland, ergibt sie duftige, frische Weißweine.",
+      "facts": [],
+      "pairing": "",
+      "profile": [
+        { "cat": "Fruchtig", "notes": "gelber Pfirsich, grüner Apfel" },
+        { "cat": "Blumig", "notes": "Orangenblüte" }
+      ],
+      "price": 11.95,
+      "volume": "0,75 l",
+      "image": "img/wein-1.png",
+      "geo": { "lat": 39.35, "lon": -0.75 },
+      "grapeInfo": "Malvasía ist keine einzelne Sorte, sondern eine ganze Familie alter Reben aus dem Mittelmeerraum. Typisch sind ein blumiger Duft und Noten von Steinobst."
+    },
+    {
+      "id": "calandio",
+      "nr": 2,
+      "name": "Calandio Monastrell",
+      "vintage": 2025,
+      "type": "Rotwein",
+      "tint": "#8e1b3a",
+      "country": "Spanien",
+      "region": "Jumilla",
+      "grapes": "Monastrell",
+      "intro": "Monastrell, in Frankreich Mourvèdre genannt, ist die Leitrebsorte von Jumilla im heißen, trockenen Hochland von Murcia. Sie bringt dunkle, sonnige Rotweine hervor.",
+      "facts": [],
+      "pairing": "",
+      "profile": [
+        { "cat": "Fruchtig", "notes": "Schwarzkirsche" },
+        { "cat": "Pflanzlich", "notes": "balsamische Noten" },
+        { "cat": "Würzig", "notes": "Rosmarin, Thymian, mediterrane Kräuter" }
+      ],
+      "price": 9.95,
+      "volume": "0,75 l",
+      "image": "img/wein-2.png",
+      "geo": { "lat": 38.47, "lon": -1.33 },
+      "grapeInfo": "Monastrell reift spät und braucht viel Sonne. Die dicken Beerenschalen geben dunkle Farbe, reife Frucht und kräftige Gerbstoffe."
+    },
+    {
+      "id": "sebastiao",
+      "nr": 3,
+      "name": "S. Sebastião Reserva",
+      "vintage": 2023,
+      "type": "Rotwein",
+      "tint": "#6d1730",
+      "country": "Portugal",
+      "region": "Vinho Regional Lisboa",
+      "grapes": "Syrah & Touriga Nacional",
+      "intro": "Auf dem Etikett steht „SyTN“: Syrah trifft auf Touriga Nacional, Portugals wichtigste rote Rebsorte. Die Region Lisboa liegt nördlich von Lissabon und wird vom Atlantik gekühlt.",
+      "facts": [
+        { "label": "Barrique", "value": "12 Monate" },
+        { "label": "Holz", "value": "französische Eiche" }
+      ],
+      "pairing": "Rind",
+      "profile": [
+        { "cat": "Fruchtig", "notes": "Schwarzkirsche" },
+        { "cat": "Beerig", "notes": "Heidelbeere, Brombeere" },
+        { "cat": "Rauchig", "notes": "Tabak" }
+      ],
+      "price": 13.95,
+      "volume": "0,75 l",
+      "image": "img/wein-3.png",
+      "geo": { "lat": 39.1, "lon": -9.15 },
+      "grapeInfo": "Touriga Nacional ist auch eine der wichtigsten Sorten für Portwein. Syrah stammt von der Rhône und bringt dunkle Beeren und Pfeffer mit."
+    },
+    {
+      "id": "cal-calas",
+      "nr": 4,
+      "name": "Capçanes »Cal Calàs«",
+      "vintage": 2024,
+      "type": "Rotwein",
+      "tint": "#9c2437",
+      "country": "Spanien",
+      "region": "D.O. Montsant, Katalonien",
+      "grapes": "",
+      "intro": "Montsant umschließt das berühmte Priorat wie ein Ring. Der Celler de Capçanes stammt aus dem gleichnamigen Dorf im Süden der Region.",
+      "facts": [
+        { "label": "Barrique", "value": "10 Monate" },
+        { "label": "Holz", "value": "französische Eiche" }
+      ],
+      "pairing": "Geflügel, vegetarische Gerichte",
+      "profile": [
+        { "cat": "Fruchtig", "notes": "blaue Pflaume, Knupperkirsche" },
+        { "cat": "Würzig", "notes": "Zimt" },
+        { "cat": "Rauchig", "notes": "Zigarrenkiste" },
+        { "cat": "Geröstet", "notes": "Toast, Zedernholz" }
+      ],
+      "price": 19.95,
+      "volume": "0,75 l",
+      "image": "img/wein-4.png",
+      "geo": { "lat": 41.1, "lon": 0.78 },
+      "grapeInfo": "In Montsant wachsen vor allem Garnacha und Cariñena, oft an steilen Hängen auf kargen Böden."
+    },
+    {
+      "id": "terra-hispania",
+      "nr": 5,
+      "name": "Terra Hispania Gran Reserva",
+      "vintage": 2019,
+      "type": "Rotwein",
+      "tint": "#7a2a24",
+      "country": "Spanien",
+      "region": "D.O.Ca. Rioja",
+      "grapes": "",
+      "intro": "Gran Reserva ist die höchste Reifestufe der Rioja: mindestens fünf Jahre Reife, davon mindestens zwei im Holzfass. Die Hauptrebsorte der Region ist Tempranillo.",
+      "facts": [
+        { "label": "Barrique", "value": "36 Monate" }
+      ],
+      "pairing": "",
+      "profile": [
+        { "cat": "Fruchtig", "notes": "Knupperkirsche, blaue Pflaume" },
+        { "cat": "Würzig", "notes": "Vanille" }
+      ],
+      "price": 25.9,
+      "volume": "0,75 l",
+      "image": "img/wein-5.png",
+      "geo": { "lat": 42.51, "lon": -2.62 },
+      "grapeInfo": "Die Reifestufen der Rioja sagen, wie lange ein Wein vor dem Verkauf reifen musste: Crianza, Reserva und als längste Gran Reserva."
+    },
+    {
+      "id": "mesa-30",
+      "nr": 6,
+      "name": "MESA/30",
+      "vintage": null,
+      "type": "Rotwein",
+      "tint": "#4a1426",
+      "country": "Spanien",
+      "region": "Edición Aniversario",
+      "grapes": "",
+      "intro": "Eine Jubiläumsedition: Der Wein trägt die 30 im Namen, weil Vinos 30 Jahre feiert. Auf dem Etikett schlägt ein Pfau sein Rad.",
+      "facts": [
+        { "label": "Barrique", "value": "18 Monate" }
+      ],
+      "pairing": "",
+      "profile": [
+        { "cat": "Fruchtig", "notes": "Schwarzkirsche" },
+        { "cat": "Beerig", "notes": "Brombeere" },
+        { "cat": "Würzig", "notes": "schwarzer Pfeffer" },
+        { "cat": "Geröstet", "notes": "Kaffee" }
+      ],
+      "price": 30,
+      "volume": "0,75 l",
+      "image": "img/wein-6.png",
+      "geo": null,
+      "grapeInfo": ""
+    }
+  ]
+}
